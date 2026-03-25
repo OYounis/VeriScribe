@@ -1,0 +1,32 @@
+<div class="method-detail" id="{{ method.anchor_id }}">
+    <h3 class="method-name">
+        {% if method.visibility is defined and method.visibility.value != "public" %}
+        <span class="visibility-badge {{ method.visibility.value }}">{{ method.visibility.value }}</span>
+        {% endif %}
+        {% if method.is_virtual %}<span class="badge virtual">virtual</span>{% endif %}
+        {% if method.is_static %}<span class="badge static">static</span>{% endif %}
+        {% if method.is_pure %}<span class="badge pure">pure</span>{% endif %}
+        {% if method.return_type is defined and method.return_type %}
+        <span class="return-type">{{ method.return_type }}</span>
+        {% endif %}
+        <code>{{ method.name }}</code>
+        ({% for arg in method.arguments %}<span class="arg">{{ arg.direction }} {{ arg.type_str }} {{ arg.name }}{% if arg.default_value %} = {{ arg.default_value }}{% endif %}</span>{% if not loop.last %}, {% endif %}{% endfor %})
+    </h3>
+    {% if method.brief %}
+    <p class="method-brief">{{ method.brief }}</p>
+    {% endif %}
+    {% if method.description %}
+    <div class="method-description">{{ method.description | markdown | safe }}</div>
+    {% endif %}
+    {% if method.arguments %}
+    <div class="method-params">
+        <h4>Arguments</h4>
+        <dl>
+        {% for arg in method.arguments %}
+            <dt><code>{{ arg.name }}</code> (<code>{{ arg.type_str }}</code>)</dt>
+            <dd>{{ arg.brief }}</dd>
+        {% endfor %}
+        </dl>
+    </div>
+    {% endif %}
+</div>

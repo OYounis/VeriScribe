@@ -1,0 +1,56 @@
+{% if front_matter %}---
+title: "{{ project.name }} Documentation"
+version: "{{ project.version }}"
+description: "{{ project.description }}"
+---
+{% endif %}
+# {{ project.name }}
+
+{% if project.description %}{{ project.description }}{% endif %}
+
+{% if project.version %}**Version:** {{ project.version }}{% endif %}
+{% if project.author %} | **Author:** {{ project.author }}{% endif %}
+
+## Statistics
+
+| Metric | Value |
+|--------|-------|
+| Total Entities | {{ stats.total_entities }} |
+| Documented | {{ stats.documented_entities }} |
+| Coverage | {{ "%.1f" | format(stats.coverage_percent) }}% |
+
+{% if modules %}
+## Modules
+
+| Name | Description |
+|------|-------------|
+{% for m in modules %}| [{{ m.name }}](module_{{ m.name }}.md) | {{ m.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if classes %}
+## Classes
+
+| Name | Description |
+|------|-------------|
+{% for c in classes %}| [{{ c.name }}](class_{{ c.name }}.md) | {{ c.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if packages %}
+## Packages
+
+| Name | Description |
+|------|-------------|
+{% for p in packages %}| [{{ p.name }}](package_{{ p.name }}.md) | {{ p.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if interfaces %}
+## Interfaces
+
+| Name | Description |
+|------|-------------|
+{% for i in interfaces %}| [{{ i.name }}](interface_{{ i.name }}.md) | {{ i.brief }} |
+{% endfor %}
+{% endif %}

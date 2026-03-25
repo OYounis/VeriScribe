@@ -1,0 +1,76 @@
+{% if front_matter %}---
+title: "{{ entity.name }}"
+kind: "module"
+---
+{% endif %}
+# Module: {{ entity.name }}
+
+{% if entity.brief %}> {{ entity.brief }}{% endif %}
+
+{% if entity.deprecated %}> **Deprecated:** {{ entity.deprecated_message }}{% endif %}
+
+{% if entity.description %}
+{{ entity.description }}
+{% endif %}
+
+{% if entity.pinout_svg and embed_diagrams %}
+<details>
+<summary>Pin Diagram</summary>
+
+{{ entity.pinout_svg }}
+
+</details>
+{% endif %}
+
+{% if entity.parameters %}
+## Parameters
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+{% for p in entity.parameters %}| `{{ p.name }}` | `{{ p.type_str }}` | {% if p.default_value %}`{{ p.default_value }}`{% endif %} | {{ p.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.ports %}
+## Ports
+
+| Direction | Name | Type | Width | Description |
+|-----------|------|------|-------|-------------|
+{% for port in entity.ports %}| {{ port.direction }} | `{{ port.name }}` | `{{ port.type_str }}` | {% if port.width %}{{ port.width }}{% endif %} | {{ port.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.instances %}
+## Instances
+
+| Instance | Module | Description |
+|----------|--------|-------------|
+{% for inst in entity.instances %}| {{ inst.name }} | [{{ inst.module_name }}](module_{{ inst.module_name }}.md) | {{ inst.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.functions %}
+## Functions
+
+{% for func in entity.functions %}
+### `{{ func.name }}`
+
+{% if func.brief %}{{ func.brief }}{% endif %}
+
+{% if func.arguments %}
+| Argument | Direction | Type | Description |
+|----------|-----------|------|-------------|
+{% for arg in func.arguments %}| `{{ arg.name }}` | {{ arg.direction }} | `{{ arg.type_str }}` | {{ arg.brief }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}
+{% endif %}
+
+{% if entity.source_text %}
+## Source
+
+```systemverilog
+{{ entity.source_text }}
+```
+{% endif %}

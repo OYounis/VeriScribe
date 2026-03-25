@@ -1,0 +1,50 @@
+{% if front_matter %}---
+title: "{{ entity.name }}"
+kind: "package"
+---
+{% endif %}
+# Package: {{ entity.name }}
+
+{% if entity.brief %}> {{ entity.brief }}{% endif %}
+
+{% if entity.deprecated %}> **Deprecated:** {{ entity.deprecated_message }}{% endif %}
+
+{% if entity.description %}
+{{ entity.description }}
+{% endif %}
+
+{% if entity.imports %}
+## Imports
+
+{% for imp in entity.imports %}- `{{ imp }}`
+{% endfor %}
+{% endif %}
+
+{% if entity.typedefs %}
+## Typedefs
+
+| Name | Type | Description |
+|------|------|-------------|
+{% for td in entity.typedefs %}| `{{ td.name }}` | `{{ td.underlying_type }}` | {{ td.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.classes %}
+## Classes
+
+| Name | Description |
+|------|-------------|
+{% for cls in entity.classes %}| [{{ cls.name }}](class_{{ cls.name }}.md) | {{ cls.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.functions %}
+## Functions
+
+{% for func in entity.functions %}
+### `{{ func.name }}`
+
+{% if func.brief %}{{ func.brief }}{% endif %}
+
+{% endfor %}
+{% endif %}

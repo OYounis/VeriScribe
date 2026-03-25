@@ -1,0 +1,68 @@
+# VeriScribe Configuration for sample_design test fixture
+
+project:
+  name: "Sample SoC Design"
+  version: "1.0.0"
+  description: "Test fixture for VeriScribe E2E tests"
+  author: "ASIC Team"
+
+input:
+  sources:
+    - "rtl/**/*.sv"
+    - "verif/**/*.sv"
+  exclude: []
+  include_paths: []
+  defines: {}
+  top_modules:
+    - "top_module"
+  file_encoding: "utf-8"
+
+output:
+  directory: "./docs/generated"
+  formats:
+    - html
+    - markdown
+  clean_before_build: true
+
+html:
+  theme: "default"
+  syntax_theme: "monokai"
+  search: true
+  toc_depth: 3
+  show_source_links: true
+  show_undocumented: false
+  show_private: false
+  collapse_empty_sections: true
+
+markdown:
+  flavor: "github"
+  embed_diagrams: true
+  link_style: "relative"
+  front_matter: true
+
+diagrams:
+  pinout:
+    enabled: true
+    engine: "graphviz"
+    style:
+      orientation: "LR"
+      show_widths: true
+  uml:
+    enabled: true
+    engine: "mermaid"
+    show_methods: true
+    show_properties: true
+  wavedrom:
+    enabled: true
+  mermaid:
+    enabled: true
+
+comments:
+  style: "doxygen"
+  tag_prefix: "@"
+  auto_brief: true
+  warn_undocumented: true
+  warn_missing_param: true
+
+logging:
+  level: "info"

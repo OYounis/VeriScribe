@@ -1,0 +1,50 @@
+{% if front_matter %}---
+title: "{{ entity.name }}"
+kind: "interface"
+---
+{% endif %}
+# Interface: {{ entity.name }}
+
+{% if entity.brief %}> {{ entity.brief }}{% endif %}
+
+{% if entity.deprecated %}> **Deprecated:** {{ entity.deprecated_message }}{% endif %}
+
+{% if entity.description %}
+{{ entity.description }}
+{% endif %}
+
+{% if entity.parameters %}
+## Parameters
+
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+{% for p in entity.parameters %}| `{{ p.name }}` | `{{ p.type_str }}` | {% if p.default_value %}`{{ p.default_value }}`{% endif %} | {{ p.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.ports %}
+## Ports
+
+| Direction | Name | Type | Width | Description |
+|-----------|------|------|-------|-------------|
+{% for port in entity.ports %}| {{ port.direction }} | `{{ port.name }}` | `{{ port.type_str }}` | {% if port.width %}{{ port.width }}{% endif %} | {{ port.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.modports %}
+## Modports
+
+{% for mp in entity.modports %}
+### {{ mp.name }}
+
+{% if mp.brief %}{{ mp.brief }}{% endif %}
+
+{% if mp.port_list %}
+| Direction | Name | Type |
+|-----------|------|------|
+{% for port in mp.port_list %}| {{ port.direction }} | `{{ port.name }}` | `{{ port.type_str }}` |
+{% endfor %}
+{% endif %}
+
+{% endfor %}
+{% endif %}

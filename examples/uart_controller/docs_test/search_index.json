@@ -1,0 +1,1378 @@
+{
+  "fields": [
+    {
+      "name": "name",
+      "boost": 10
+    },
+    {
+      "name": "brief",
+      "boost": 5
+    },
+    {
+      "name": "description",
+      "boost": 1
+    }
+  ],
+  "documents": [
+    {
+      "id": "uart_ctrl",
+      "name": "uart_ctrl",
+      "kind": "module",
+      "brief": "",
+      "description": "",
+      "url": "module_uart_ctrl.html"
+    },
+    {
+      "id": "uart_ctrl::DATA_W",
+      "name": "DATA_W",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_DATA_W.html"
+    },
+    {
+      "id": "uart_ctrl::ADDR_W",
+      "name": "ADDR_W",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_ADDR_W.html"
+    },
+    {
+      "id": "uart_ctrl::clk",
+      "name": "clk",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_clk.html"
+    },
+    {
+      "id": "uart_ctrl::rst_n",
+      "name": "rst_n",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rst_n.html"
+    },
+    {
+      "id": "uart_ctrl::psel",
+      "name": "psel",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_psel.html"
+    },
+    {
+      "id": "uart_ctrl::penable",
+      "name": "penable",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_penable.html"
+    },
+    {
+      "id": "uart_ctrl::pwrite",
+      "name": "pwrite",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pwrite.html"
+    },
+    {
+      "id": "uart_ctrl::paddr",
+      "name": "paddr",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_paddr.html"
+    },
+    {
+      "id": "uart_ctrl::pwdata",
+      "name": "pwdata",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pwdata.html"
+    },
+    {
+      "id": "uart_ctrl::prdata",
+      "name": "prdata",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_prdata.html"
+    },
+    {
+      "id": "uart_ctrl::pready",
+      "name": "pready",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pready.html"
+    },
+    {
+      "id": "uart_ctrl::pslverr",
+      "name": "pslverr",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pslverr.html"
+    },
+    {
+      "id": "uart_ctrl::txd",
+      "name": "txd",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_txd.html"
+    },
+    {
+      "id": "uart_ctrl::rxd",
+      "name": "rxd",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rxd.html"
+    },
+    {
+      "id": "uart_ctrl::irq",
+      "name": "irq",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_irq.html"
+    },
+    {
+      "id": "uart_ctrl::RegCfg",
+      "name": "RegCfg",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegCfg.html"
+    },
+    {
+      "id": "uart_ctrl::RegStatus",
+      "name": "RegStatus",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegStatus.html"
+    },
+    {
+      "id": "uart_ctrl::RegTxData",
+      "name": "RegTxData",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegTxData.html"
+    },
+    {
+      "id": "uart_ctrl::RegRxData",
+      "name": "RegRxData",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegRxData.html"
+    },
+    {
+      "id": "uart_ctrl::RegIrqEn",
+      "name": "RegIrqEn",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegIrqEn.html"
+    },
+    {
+      "id": "uart_ctrl::RegIrqStat",
+      "name": "RegIrqStat",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_RegIrqStat.html"
+    },
+    {
+      "id": "uart_ctrl::cfg_reg",
+      "name": "cfg_reg",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_cfg_reg.html"
+    },
+    {
+      "id": "uart_ctrl::irq_en",
+      "name": "irq_en",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_irq_en.html"
+    },
+    {
+      "id": "uart_ctrl::irq_stat",
+      "name": "irq_stat",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_irq_stat.html"
+    },
+    {
+      "id": "uart_ctrl::apb_write",
+      "name": "apb_write",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_apb_write.html"
+    },
+    {
+      "id": "uart_ctrl::apb_read",
+      "name": "apb_read",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_apb_read.html"
+    },
+    {
+      "id": "uart_ctrl::tx_push",
+      "name": "tx_push",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_tx_push.html"
+    },
+    {
+      "id": "uart_ctrl::tx_full",
+      "name": "tx_full",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_tx_full.html"
+    },
+    {
+      "id": "uart_ctrl::tx_empty",
+      "name": "tx_empty",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_tx_empty.html"
+    },
+    {
+      "id": "uart_ctrl::tx_busy",
+      "name": "tx_busy",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_tx_busy.html"
+    },
+    {
+      "id": "uart_ctrl::tx_wdata",
+      "name": "tx_wdata",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_tx_wdata.html"
+    },
+    {
+      "id": "uart_ctrl::rx_pop",
+      "name": "rx_pop",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_pop.html"
+    },
+    {
+      "id": "uart_ctrl::rx_valid",
+      "name": "rx_valid",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_valid.html"
+    },
+    {
+      "id": "uart_ctrl::rx_full",
+      "name": "rx_full",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_full.html"
+    },
+    {
+      "id": "uart_ctrl::rx_busy",
+      "name": "rx_busy",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_busy.html"
+    },
+    {
+      "id": "uart_ctrl::rx_rdata",
+      "name": "rx_rdata",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_rdata.html"
+    },
+    {
+      "id": "uart_ctrl::rx_error",
+      "name": "rx_error",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_error.html"
+    },
+    {
+      "id": "uart_ctrl::status",
+      "name": "status",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_status.html"
+    },
+    {
+      "id": "uart_ctrl::u_tx",
+      "name": "u_tx",
+      "kind": "instance",
+      "brief": "",
+      "description": "",
+      "url": "instance_u_tx.html"
+    },
+    {
+      "id": "uart_ctrl::always_ff",
+      "name": "always_ff",
+      "kind": "always_block",
+      "brief": "",
+      "description": "",
+      "url": "always_block_always_ff.html"
+    },
+    {
+      "id": "uart_ctrl::always_comb",
+      "name": "always_comb",
+      "kind": "always_block",
+      "brief": "",
+      "description": "",
+      "url": "always_block_always_comb.html"
+    },
+    {
+      "id": "uart_ctrl::u_rx",
+      "name": "u_rx",
+      "kind": "instance",
+      "brief": "",
+      "description": "",
+      "url": "instance_u_rx.html"
+    },
+    {
+      "id": "uart_ctrl::rxd_effective",
+      "name": "rxd_effective",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rxd_effective.html"
+    },
+    {
+      "id": "uart_pkg",
+      "name": "uart_pkg",
+      "kind": "package",
+      "brief": "",
+      "description": "",
+      "url": "package_uart_pkg.html"
+    },
+    {
+      "id": "uart_pkg::CLK_FREQ_HZ",
+      "name": "CLK_FREQ_HZ",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_CLK_FREQ_HZ.html"
+    },
+    {
+      "id": "uart_pkg::DEFAULT_BAUD",
+      "name": "DEFAULT_BAUD",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_DEFAULT_BAUD.html"
+    },
+    {
+      "id": "uart_pkg::FIFO_DEPTH",
+      "name": "FIFO_DEPTH",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_FIFO_DEPTH.html"
+    },
+    {
+      "id": "uart_pkg::BAUD_DIV_WIDTH",
+      "name": "BAUD_DIV_WIDTH",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_BAUD_DIV_WIDTH.html"
+    },
+    {
+      "id": "uart_pkg::parity_mode_e",
+      "name": "parity_mode_e",
+      "kind": "typedef",
+      "brief": "Parity mode selection",
+      "description": "",
+      "url": "typedef_parity_mode_e.html"
+    },
+    {
+      "id": "uart_pkg::stop_bits_e",
+      "name": "stop_bits_e",
+      "kind": "typedef",
+      "brief": "Number of stop bits",
+      "description": "",
+      "url": "typedef_stop_bits_e.html"
+    },
+    {
+      "id": "uart_pkg::uart_error_e",
+      "name": "uart_error_e",
+      "kind": "typedef",
+      "brief": "UART frame error flags",
+      "description": "",
+      "url": "typedef_uart_error_e.html"
+    },
+    {
+      "id": "uart_pkg::uart_cfg_t",
+      "name": "uart_cfg_t",
+      "kind": "typedef",
+      "brief": "UART configuration register (packed, register-file friendly)",
+      "description": "Written once by software before enabling the UART.  All fields take\neffect on the next transaction after the UART is (re-)enabled.",
+      "url": "typedef_uart_cfg_t.html"
+    },
+    {
+      "id": "uart_pkg::uart_status_t",
+      "name": "uart_status_t",
+      "kind": "typedef",
+      "brief": "UART status register (read-only from software)",
+      "description": "",
+      "url": "typedef_uart_status_t.html"
+    },
+    {
+      "id": "uart_pkg::calc_baud_div",
+      "name": "calc_baud_div",
+      "kind": "function",
+      "brief": "Compute the baud-rate clock divisor",
+      "description": "The 16\u00d7 oversampling clock tick is derived as:\ndivisor = CLK_FREQ_HZ / (baud_rate \u00d7 16)",
+      "url": "function_calc_baud_div.html"
+    },
+    {
+      "id": "uart_pkg::calc_baud_div::clk_hz",
+      "name": "clk_hz",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_clk_hz.html"
+    },
+    {
+      "id": "uart_pkg::calc_baud_div::baud",
+      "name": "baud",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_baud.html"
+    },
+    {
+      "id": "uart_pkg::odd_parity8",
+      "name": "odd_parity8",
+      "kind": "function",
+      "brief": "Compute odd parity over 8 data bits",
+      "description": "",
+      "url": "function_odd_parity8.html"
+    },
+    {
+      "id": "uart_pkg::odd_parity8::data",
+      "name": "data",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_data.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg",
+      "name": "uart_scoreboard_pkg",
+      "kind": "package",
+      "brief": "",
+      "description": "",
+      "url": "package_uart_scoreboard_pkg.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard",
+      "name": "UartScoreboard",
+      "kind": "class",
+      "brief": "Parameterisable scoreboard that matches TX and RX UART transactions",
+      "description": "The scoreboard sits between the TX driver and the RX monitor.  When the\ndriver sends a byte it calls `write_expected()`; when the monitor\nobserves a received byte it calls `write_actual()`.  The score",
+      "url": "class_UartScoreboard.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::T",
+      "name": "T",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_T.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::name",
+      "name": "name",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_name.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::expected_q",
+      "name": "expected_q",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_expected_q.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::actual_q",
+      "name": "actual_q",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_actual_q.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::pass_count",
+      "name": "pass_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pass_count.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::fail_count",
+      "name": "fail_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_fail_count.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::pending_count",
+      "name": "pending_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pending_count.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::verbose",
+      "name": "verbose",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_verbose.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Construct the scoreboard",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::new::name",
+      "name": "name",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_name.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::new::verbose",
+      "name": "verbose",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_verbose.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::write_expected",
+      "name": "write_expected",
+      "kind": "function",
+      "brief": "Push one expected transaction from the TX side",
+      "description": "",
+      "url": "function_write_expected.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::write_expected::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::write_actual",
+      "name": "write_actual",
+      "kind": "function",
+      "brief": "Push one observed transaction from the RX monitor",
+      "description": "",
+      "url": "function_write_actual.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::write_actual::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::report",
+      "name": "report",
+      "kind": "function",
+      "brief": "Flush all pending comparisons and print a summary",
+      "description": "Call this at the end of simulation (e.g. in a `final` block or after\n`run_phase` completes).  Returns 1 if all transactions matched,\n0 if there were any failures or pending items.",
+      "url": "function_report.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartScoreboard::_try_compare",
+      "name": "_try_compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function__try_compare.html"
+    },
+    {
+      "id": "uart_scoreboard_pkg::UartDataScoreboard",
+      "name": "UartDataScoreboard",
+      "kind": "typedef",
+      "brief": "Specialisation of UartScoreboard for UartTransaction objects",
+      "description": "This convenience typedef makes test code less verbose.",
+      "url": "typedef_UartDataScoreboard.html"
+    },
+    {
+      "id": "uart_transaction_pkg",
+      "name": "uart_transaction_pkg",
+      "kind": "package",
+      "brief": "",
+      "description": "",
+      "url": "package_uart_transaction_pkg.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransactionBase",
+      "name": "UartTransactionBase",
+      "kind": "class",
+      "brief": "Abstract base class for all UART sequence items",
+      "description": "Provides a common interface for serialisation, comparison, and display\nthat all concrete transaction types must implement.  Inheriting from this\nvirtual class ensures that scoreboards and monitors rem",
+      "url": "class_UartTransactionBase.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransactionBase::txn_id",
+      "name": "txn_id",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_txn_id.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransactionBase::created_at",
+      "name": "created_at",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_created_at.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransactionBase::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Protected constructor \u2014 only subclasses may instantiate",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction",
+      "name": "UartTransaction",
+      "kind": "class",
+      "brief": "Concrete UART data transaction \u2014 one transferred byte",
+      "description": "Captures a single UART byte along with the framing parameters that were\nactive when it was sent or received.  Used by both the driver and the\nmonitor to exchange data with the scoreboard.\n\nExample usa",
+      "url": "class_UartTransaction.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::data",
+      "name": "data",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_data.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::parity",
+      "name": "parity",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_parity.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::stop_bits",
+      "name": "stop_bits",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_stop_bits.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::parity_bit",
+      "name": "parity_bit",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_parity_bit.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::rx_error",
+      "name": "rx_error",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_error.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::is_tx",
+      "name": "is_tx",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_is_tx.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Create a new UART transaction",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::new::data",
+      "name": "data",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_data.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::new::parity",
+      "name": "parity",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_parity.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::new::stop_bits",
+      "name": "stop_bits",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_stop_bits.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::new::is_tx",
+      "name": "is_tx",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_is_tx.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::_compute_parity",
+      "name": "_compute_parity",
+      "kind": "function",
+      "brief": "Compute and store the parity bit based on data and parity mode",
+      "description": "",
+      "url": "function__compute_parity.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::has_error",
+      "name": "has_error",
+      "kind": "function",
+      "brief": "Return true if the receiver reported any error for this byte",
+      "description": "",
+      "url": "function_has_error.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::to_string",
+      "name": "to_string",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_to_string.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::compare",
+      "name": "compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_compare.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::compare::other",
+      "name": "other",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_other.html"
+    },
+    {
+      "id": "uart_transaction_pkg::UartTransaction::clone",
+      "name": "clone",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_clone.html"
+    },
+    {
+      "id": "UartScoreboard",
+      "name": "UartScoreboard",
+      "kind": "class",
+      "brief": "Parameterisable scoreboard that matches TX and RX UART transactions",
+      "description": "The scoreboard sits between the TX driver and the RX monitor.  When the\ndriver sends a byte it calls `write_expected()`; when the monitor\nobserves a received byte it calls `write_actual()`.  The score",
+      "url": "class_UartScoreboard.html"
+    },
+    {
+      "id": "UartScoreboard::T",
+      "name": "T",
+      "kind": "parameter",
+      "brief": "",
+      "description": "",
+      "url": "parameter_T.html"
+    },
+    {
+      "id": "UartScoreboard::name",
+      "name": "name",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_name.html"
+    },
+    {
+      "id": "UartScoreboard::expected_q",
+      "name": "expected_q",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_expected_q.html"
+    },
+    {
+      "id": "UartScoreboard::actual_q",
+      "name": "actual_q",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_actual_q.html"
+    },
+    {
+      "id": "UartScoreboard::pass_count",
+      "name": "pass_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pass_count.html"
+    },
+    {
+      "id": "UartScoreboard::fail_count",
+      "name": "fail_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_fail_count.html"
+    },
+    {
+      "id": "UartScoreboard::pending_count",
+      "name": "pending_count",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_pending_count.html"
+    },
+    {
+      "id": "UartScoreboard::verbose",
+      "name": "verbose",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_verbose.html"
+    },
+    {
+      "id": "UartScoreboard::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Construct the scoreboard",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "UartScoreboard::new::name",
+      "name": "name",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_name.html"
+    },
+    {
+      "id": "UartScoreboard::new::verbose",
+      "name": "verbose",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_verbose.html"
+    },
+    {
+      "id": "UartScoreboard::write_expected",
+      "name": "write_expected",
+      "kind": "function",
+      "brief": "Push one expected transaction from the TX side",
+      "description": "",
+      "url": "function_write_expected.html"
+    },
+    {
+      "id": "UartScoreboard::write_expected::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "UartScoreboard::write_actual",
+      "name": "write_actual",
+      "kind": "function",
+      "brief": "Push one observed transaction from the RX monitor",
+      "description": "",
+      "url": "function_write_actual.html"
+    },
+    {
+      "id": "UartScoreboard::write_actual::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "UartScoreboard::report",
+      "name": "report",
+      "kind": "function",
+      "brief": "Flush all pending comparisons and print a summary",
+      "description": "Call this at the end of simulation (e.g. in a `final` block or after\n`run_phase` completes).  Returns 1 if all transactions matched,\n0 if there were any failures or pending items.",
+      "url": "function_report.html"
+    },
+    {
+      "id": "UartScoreboard::_try_compare",
+      "name": "_try_compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function__try_compare.html"
+    },
+    {
+      "id": "new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Protected constructor \u2014 only subclasses may instantiate",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "new::name",
+      "name": "name",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_name.html"
+    },
+    {
+      "id": "new::verbose",
+      "name": "verbose",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_verbose.html"
+    },
+    {
+      "id": "write_expected",
+      "name": "write_expected",
+      "kind": "function",
+      "brief": "Push one expected transaction from the TX side",
+      "description": "",
+      "url": "function_write_expected.html"
+    },
+    {
+      "id": "write_expected::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "write_actual",
+      "name": "write_actual",
+      "kind": "function",
+      "brief": "Push one observed transaction from the RX monitor",
+      "description": "",
+      "url": "function_write_actual.html"
+    },
+    {
+      "id": "write_actual::txn",
+      "name": "txn",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_txn.html"
+    },
+    {
+      "id": "report",
+      "name": "report",
+      "kind": "function",
+      "brief": "Flush all pending comparisons and print a summary",
+      "description": "Call this at the end of simulation (e.g. in a `final` block or after\n`run_phase` completes).  Returns 1 if all transactions matched,\n0 if there were any failures or pending items.",
+      "url": "function_report.html"
+    },
+    {
+      "id": "_try_compare",
+      "name": "_try_compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function__try_compare.html"
+    },
+    {
+      "id": "UartDataScoreboard",
+      "name": "UartDataScoreboard",
+      "kind": "typedef",
+      "brief": "Specialisation of UartScoreboard for UartTransaction objects",
+      "description": "This convenience typedef makes test code less verbose.",
+      "url": "typedef_UartDataScoreboard.html"
+    },
+    {
+      "id": "UartTransactionBase",
+      "name": "UartTransactionBase",
+      "kind": "class",
+      "brief": "Abstract base class for all UART sequence items",
+      "description": "Provides a common interface for serialisation, comparison, and display\nthat all concrete transaction types must implement.  Inheriting from this\nvirtual class ensures that scoreboards and monitors rem",
+      "url": "class_UartTransactionBase.html"
+    },
+    {
+      "id": "UartTransactionBase::txn_id",
+      "name": "txn_id",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_txn_id.html"
+    },
+    {
+      "id": "UartTransactionBase::created_at",
+      "name": "created_at",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_created_at.html"
+    },
+    {
+      "id": "UartTransactionBase::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Protected constructor \u2014 only subclasses may instantiate",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "UartTransaction",
+      "name": "UartTransaction",
+      "kind": "class",
+      "brief": "Concrete UART data transaction \u2014 one transferred byte",
+      "description": "Captures a single UART byte along with the framing parameters that were\nactive when it was sent or received.  Used by both the driver and the\nmonitor to exchange data with the scoreboard.\n\nExample usa",
+      "url": "class_UartTransaction.html"
+    },
+    {
+      "id": "UartTransaction::data",
+      "name": "data",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_data.html"
+    },
+    {
+      "id": "UartTransaction::parity",
+      "name": "parity",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_parity.html"
+    },
+    {
+      "id": "UartTransaction::stop_bits",
+      "name": "stop_bits",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_stop_bits.html"
+    },
+    {
+      "id": "UartTransaction::parity_bit",
+      "name": "parity_bit",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_parity_bit.html"
+    },
+    {
+      "id": "UartTransaction::rx_error",
+      "name": "rx_error",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_rx_error.html"
+    },
+    {
+      "id": "UartTransaction::is_tx",
+      "name": "is_tx",
+      "kind": "variable",
+      "brief": "",
+      "description": "",
+      "url": "variable_is_tx.html"
+    },
+    {
+      "id": "UartTransaction::new",
+      "name": "new",
+      "kind": "function",
+      "brief": "Create a new UART transaction",
+      "description": "",
+      "url": "function_new.html"
+    },
+    {
+      "id": "UartTransaction::new::data",
+      "name": "data",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_data.html"
+    },
+    {
+      "id": "UartTransaction::new::parity",
+      "name": "parity",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_parity.html"
+    },
+    {
+      "id": "UartTransaction::new::stop_bits",
+      "name": "stop_bits",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_stop_bits.html"
+    },
+    {
+      "id": "UartTransaction::new::is_tx",
+      "name": "is_tx",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_is_tx.html"
+    },
+    {
+      "id": "UartTransaction::_compute_parity",
+      "name": "_compute_parity",
+      "kind": "function",
+      "brief": "Compute and store the parity bit based on data and parity mode",
+      "description": "",
+      "url": "function__compute_parity.html"
+    },
+    {
+      "id": "UartTransaction::has_error",
+      "name": "has_error",
+      "kind": "function",
+      "brief": "Return true if the receiver reported any error for this byte",
+      "description": "",
+      "url": "function_has_error.html"
+    },
+    {
+      "id": "UartTransaction::to_string",
+      "name": "to_string",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_to_string.html"
+    },
+    {
+      "id": "UartTransaction::compare",
+      "name": "compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_compare.html"
+    },
+    {
+      "id": "UartTransaction::compare::other",
+      "name": "other",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_other.html"
+    },
+    {
+      "id": "UartTransaction::clone",
+      "name": "clone",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_clone.html"
+    },
+    {
+      "id": "_compute_parity",
+      "name": "_compute_parity",
+      "kind": "function",
+      "brief": "Compute and store the parity bit based on data and parity mode",
+      "description": "",
+      "url": "function__compute_parity.html"
+    },
+    {
+      "id": "has_error",
+      "name": "has_error",
+      "kind": "function",
+      "brief": "Return true if the receiver reported any error for this byte",
+      "description": "",
+      "url": "function_has_error.html"
+    },
+    {
+      "id": "to_string",
+      "name": "to_string",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_to_string.html"
+    },
+    {
+      "id": "compare",
+      "name": "compare",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_compare.html"
+    },
+    {
+      "id": "compare::other",
+      "name": "other",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_other.html"
+    },
+    {
+      "id": "clone",
+      "name": "clone",
+      "kind": "function",
+      "brief": "",
+      "description": "",
+      "url": "function_clone.html"
+    },
+    {
+      "id": "parity_mode_e",
+      "name": "parity_mode_e",
+      "kind": "typedef",
+      "brief": "Parity mode selection",
+      "description": "",
+      "url": "typedef_parity_mode_e.html"
+    },
+    {
+      "id": "stop_bits_e",
+      "name": "stop_bits_e",
+      "kind": "typedef",
+      "brief": "Number of stop bits",
+      "description": "",
+      "url": "typedef_stop_bits_e.html"
+    },
+    {
+      "id": "uart_error_e",
+      "name": "uart_error_e",
+      "kind": "typedef",
+      "brief": "UART frame error flags",
+      "description": "",
+      "url": "typedef_uart_error_e.html"
+    },
+    {
+      "id": "uart_cfg_t",
+      "name": "uart_cfg_t",
+      "kind": "typedef",
+      "brief": "UART configuration register (packed, register-file friendly)",
+      "description": "Written once by software before enabling the UART.  All fields take\neffect on the next transaction after the UART is (re-)enabled.",
+      "url": "typedef_uart_cfg_t.html"
+    },
+    {
+      "id": "uart_status_t",
+      "name": "uart_status_t",
+      "kind": "typedef",
+      "brief": "UART status register (read-only from software)",
+      "description": "",
+      "url": "typedef_uart_status_t.html"
+    },
+    {
+      "id": "calc_baud_div",
+      "name": "calc_baud_div",
+      "kind": "function",
+      "brief": "Compute the baud-rate clock divisor",
+      "description": "The 16\u00d7 oversampling clock tick is derived as:\ndivisor = CLK_FREQ_HZ / (baud_rate \u00d7 16)",
+      "url": "function_calc_baud_div.html"
+    },
+    {
+      "id": "calc_baud_div::clk_hz",
+      "name": "clk_hz",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_clk_hz.html"
+    },
+    {
+      "id": "calc_baud_div::baud",
+      "name": "baud",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_baud.html"
+    },
+    {
+      "id": "odd_parity8",
+      "name": "odd_parity8",
+      "kind": "function",
+      "brief": "Compute odd parity over 8 data bits",
+      "description": "",
+      "url": "function_odd_parity8.html"
+    },
+    {
+      "id": "odd_parity8::data",
+      "name": "data",
+      "kind": "argument",
+      "brief": "",
+      "description": "",
+      "url": "argument_data.html"
+    },
+    {
+      "id": "uart_rx",
+      "name": "uart_rx",
+      "kind": "module",
+      "brief": "",
+      "description": "",
+      "url": "module_uart_rx.html"
+    },
+    {
+      "id": "uart_tx",
+      "name": "uart_tx",
+      "kind": "module",
+      "brief": "",
+      "description": "",
+      "url": "module_uart_tx.html"
+    }
+  ]
+}

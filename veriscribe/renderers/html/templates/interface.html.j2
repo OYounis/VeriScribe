@@ -1,0 +1,88 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ entity.name }}{% endblock %}
+{% block content %}
+<h1 class="entity-name">
+    <span class="kind-badge interface">interface</span> {{ entity.name }}
+</h1>
+
+{% if entity.brief %}
+<p class="brief">{{ entity.brief | markdown | safe }}</p>
+{% endif %}
+
+{% if entity.deprecated %}
+<div class="deprecated-warning">Deprecated: {{ entity.deprecated_message }}</div>
+{% endif %}
+
+{% if entity.description %}
+<section class="description">{{ entity.description | markdown | safe }}</section>
+{% endif %}
+
+{% if entity.parameters %}
+<section>
+    <h2>Parameters</h2>
+    {% with params=entity.parameters %}
+    {% include "partials/param_table.html.j2" %}
+    {% endwith %}
+</section>
+{% endif %}
+
+{% if entity.ports %}
+<section>
+    <h2>Ports</h2>
+    {% with ports=entity.ports %}
+    {% include "partials/port_table.html.j2" %}
+    {% endwith %}
+</section>
+{% endif %}
+
+{% if entity.modports %}
+<section>
+    <h2>Modports</h2>
+    {% for mp in entity.modports %}
+    <div class="modport-detail">
+        <h3 id="modport-{{ mp.name }}">{{ mp.name }}</h3>
+        {% if mp.brief %}<p>{{ mp.brief }}</p>{% endif %}
+        {% if mp.port_list %}
+        <div class="table-responsive">
+        <table class="port-table">
+            <thead>
+                <tr><th>Direction</th><th>Name</th><th>Type</th></tr>
+            </thead>
+            <tbody>
+            {% for port in mp.port_list %}
+            <tr>
+                <td><span class="port-dir dir-{{ port.direction }}">{{ port.direction }}</span></td>
+                <td><code>{{ port.name }}</code></td>
+                <td><code>{{ port.type_str }}</code></td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        </div>
+        {% endif %}
+    </div>
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.functions %}
+<section>
+    <h2>Functions</h2>
+    {% for func in entity.functions %}
+    {% with method=func %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endwith %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if config.html.show_source_links and entity.source_text %}
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code">{{ entity.source_text | highlight_sv | safe }}</pre>
+    </details>
+</section>
+{% endif %}
+{% endblock %}

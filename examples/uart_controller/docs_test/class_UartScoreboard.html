@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UartScoreboard — UART Controller</title>
+    
+    <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="static/css/syntax.css">
+    
+    
+</head>
+<body>
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">&#9776;</button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            
+            <h1 class="project-name">UART Controller</h1>
+            <span class="project-version">1.0.0</span>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <nav class="sidebar-nav" id="nav">
+            
+<div class="nav-group">
+    <h3 class="nav-group-title">Packages</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="package_uart_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_scoreboard_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_scoreboard_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_transaction_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_transaction_pkg
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Modules</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="module_uart_ctrl.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_ctrl
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_rx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_rx
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_tx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_tx
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Classes</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Functions</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+        </nav>
+    </aside>
+    <main class="content">
+        <header class="content-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="index.html">Home</a></li>
+        
+        
+        <li><a href="hierarchy.html">Classs</a></li>
+        
+        <li>UartScoreboard</li>
+        
+        
+    </ol>
+</nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+        </header>
+        <article class="page-content">
+            
+<h1 class="entity-name">
+    <span class="kind-badge class">class</span> UartScoreboard
+    
+    
+</h1>
+
+
+
+
+<p class="brief"><p>Parameterisable scoreboard that matches TX and RX UART transactions</p></p>
+
+
+
+
+
+
+
+<section class="description"><p>The scoreboard sits between the TX driver and the RX monitor.  When the
+driver sends a byte it calls <code>write_expected()</code>; when the monitor
+observes a received byte it calls <code>write_actual()</code>.  The scoreboard
+compares them in order and accumulates pass/fail statistics.</p>
+<p>Type parameter <code>T</code> allows the scoreboard to be reused with any
+transaction type that extends <code>UartTransactionBase</code>.</p>
+<h2>Usage</h2>
+<div class="codehilite"><pre><span></span><code><span class="n">UartScoreboard</span><span class="w"> </span><span class="p">#(</span><span class="n">UartTransaction</span><span class="p">)</span><span class="w"> </span><span class="n">sb</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="p">(</span><span class="s">&quot;UART_SB&quot;</span><span class="p">);</span>
+<span class="n">sb</span><span class="p">.</span><span class="n">write_expected</span><span class="p">(</span><span class="n">tx_txn</span><span class="p">);</span><span class="w">   </span><span class="c1">// called by driver</span>
+<span class="n">sb</span><span class="p">.</span><span class="n">write_actual</span><span class="p">(</span><span class="n">rx_txn</span><span class="p">);</span><span class="w">     </span><span class="c1">// called by monitor</span>
+<span class="n">sb</span><span class="p">.</span><span class="n">report</span><span class="p">();</span><span class="w">                 </span><span class="c1">// print summary at end of sim</span>
+</code></pre></div></section>
+
+
+
+<section>
+    <h2>Type Parameters</h2>
+    
+    <div class="table-responsive">
+<table class="param-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+    
+    <tr>
+        <td><code>T</code></td>
+        <td><code></code></td>
+        <td></td>
+        <td></td>
+    </tr>
+    
+    </tbody>
+</table>
+</div>
+    
+</section>
+
+
+
+
+
+<section>
+    <h2>Methods</h2>
+    
+    <div class="method-detail" id="uartscoreboard-new">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">void</span>
+        
+        <code>new</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Construct the scoreboard</p>
+    
+    
+    
+</div>
+    
+    <div class="method-detail" id="uartscoreboard-write_expected">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">void</span>
+        
+        <code>write_expected</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Push one expected transaction from the TX side</p>
+    
+    
+    
+</div>
+    
+    <div class="method-detail" id="uartscoreboard-write_actual">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">void</span>
+        
+        <code>write_actual</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Push one observed transaction from the RX monitor</p>
+    
+    
+    
+</div>
+    
+    <div class="method-detail" id="uartscoreboard-report">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">bit</span>
+        
+        <code>report</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Flush all pending comparisons and print a summary</p>
+    
+    
+    <div class="method-description"><p>Call this at the end of simulation (e.g. in a <code>final</code> block or after
+<code>run_phase</code> completes).  Returns 1 if all transactions matched,
+0 if there were any failures or pending items.</p></div>
+    
+    
+</div>
+    
+    <div class="method-detail" id="uartscoreboard-_try_compare">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">void</span>
+        
+        <code>_try_compare</code>
+        ()
+    </h3>
+    
+    
+    
+</div>
+    
+</section>
+
+
+
+
+
+
+
+
+
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code"><div class="highlight"><pre><span></span><span class="c1">/// @brief Parameterisable scoreboard that matches TX and RX UART transactions</span>
+<span class="c1">///</span>
+<span class="c1">/// The scoreboard sits between the TX driver and the RX monitor.  When the</span>
+<span class="c1">/// driver sends a byte it calls `write_expected()`; when the monitor</span>
+<span class="c1">/// observes a received byte it calls `write_actual()`.  The scoreboard</span>
+<span class="c1">/// compares them in order and accumulates pass/fail statistics.</span>
+<span class="c1">///</span>
+<span class="c1">/// Type parameter `T` allows the scoreboard to be reused with any</span>
+<span class="c1">/// transaction type that extends `UartTransactionBase`.</span>
+<span class="c1">///</span>
+<span class="c1">/// ## Usage</span>
+<span class="c1">///</span>
+<span class="c1">/// ```systemverilog</span>
+<span class="c1">/// UartScoreboard #(UartTransaction) sb = new(&quot;UART_SB&quot;);</span>
+<span class="c1">/// sb.write_expected(tx_txn);   // called by driver</span>
+<span class="c1">/// sb.write_actual(rx_txn);     // called by monitor</span>
+<span class="c1">/// sb.report();                 // print summary at end of sim</span>
+<span class="c1">/// ```</span>
+<span class="c1">///</span>
+<span class="c1">/// @mermaid</span>
+<span class="c1">/// sequenceDiagram</span>
+<span class="c1">///     participant Driver</span>
+<span class="c1">///     participant Scoreboard</span>
+<span class="c1">///     participant Monitor</span>
+<span class="c1">///     Driver-&gt;&gt;Scoreboard: write_expected(tx_txn)</span>
+<span class="c1">///     Monitor-&gt;&gt;Scoreboard: write_actual(rx_txn)</span>
+<span class="c1">///     Scoreboard-&gt;&gt;Scoreboard: compare()</span>
+<span class="c1">///     Scoreboard-&gt;&gt;Scoreboard: update pass/fail counters</span>
+<span class="c1">/// @endmermaid</span>
+<span class="kd">class</span><span class="w"> </span><span class="nc">UartScoreboard</span><span class="w"> </span><span class="p">#(</span><span class="kt">type</span><span class="w"> </span><span class="n">T</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">UartTransactionBase</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Fields</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Human-readable name for log messages</span>
+<span class="w">    </span><span class="kt">string</span><span class="w"> </span><span class="n">name</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Expected-transaction queue (FIFO order)</span>
+<span class="w">    </span><span class="n">T</span><span class="w"> </span><span class="n">expected_q</span><span class="p">[$];</span>
+<span class="w">    </span><span class="c1">/// @brief Actual-transaction queue (FIFO order, drained against expected)</span>
+<span class="w">    </span><span class="n">T</span><span class="w"> </span><span class="n">actual_q</span><span class="p">[$];</span>
+<span class="w">    </span><span class="c1">/// @brief Number of passing comparisons</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">pass_count</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Number of failing comparisons</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">fail_count</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Number of unmatched expected transactions at report time</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">pending_count</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Enable verbose per-transaction logging</span>
+<span class="w">    </span><span class="kt">bit</span><span class="w"> </span><span class="n">verbose</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Constructor</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Construct the scoreboard</span>
+<span class="w">    </span><span class="c1">/// @param[in] name     Identifier used in log messages</span>
+<span class="w">    </span><span class="c1">/// @param[in] verbose  Enable per-transaction log output (default 0)</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="k">new</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;UartScoreboard&quot;</span><span class="p">,</span><span class="w"> </span><span class="kt">bit</span><span class="w"> </span><span class="n">verbose</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">name</span><span class="w">        </span><span class="o">=</span><span class="w"> </span><span class="n">name</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">verbose</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="n">verbose</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">pass_count</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">fail_count</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">pending_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Public API</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Push one expected transaction from the TX side</span>
+<span class="w">    </span><span class="c1">/// @param[in] txn  Transaction produced by the TX driver</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">write_expected</span><span class="p">(</span><span class="n">T</span><span class="w"> </span><span class="n">txn</span><span class="p">);</span>
+<span class="w">        </span><span class="n">expected_q</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">txn</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<span class="w">            </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;[%0t] %s EXPECTED: %s&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">$</span><span class="kt">time</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">txn</span><span class="p">.</span><span class="n">to_string</span><span class="p">());</span>
+<span class="w">        </span><span class="n">_try_compare</span><span class="p">();</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Push one observed transaction from the RX monitor</span>
+<span class="w">    </span><span class="c1">/// @param[in] txn  Transaction captured by the RX monitor</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">write_actual</span><span class="p">(</span><span class="n">T</span><span class="w"> </span><span class="n">txn</span><span class="p">);</span>
+<span class="w">        </span><span class="n">actual_q</span><span class="p">.</span><span class="n">push_back</span><span class="p">(</span><span class="n">txn</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<span class="w">            </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;[%0t] %s ACTUAL:   %s&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">$</span><span class="kt">time</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">txn</span><span class="p">.</span><span class="n">to_string</span><span class="p">());</span>
+<span class="w">        </span><span class="n">_try_compare</span><span class="p">();</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Flush all pending comparisons and print a summary</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// Call this at the end of simulation (e.g. in a `final` block or after</span>
+<span class="w">    </span><span class="c1">/// `run_phase` completes).  Returns 1 if all transactions matched,</span>
+<span class="w">    </span><span class="c1">/// 0 if there were any failures or pending items.</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// @return 1 = all pass, 0 = one or more failures/pending</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="kt">bit</span><span class="w"> </span><span class="n">report</span><span class="p">();</span>
+<span class="w">        </span><span class="n">pending_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">expected_q</span><span class="p">.</span><span class="n">size</span><span class="p">();</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;======================================&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;  Scoreboard: %s&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;  PASS:    %0d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">pass_count</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;  FAIL:    %0d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">fail_count</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;  PENDING: %0d (unmatched expected)&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">pending_count</span><span class="p">);</span>
+<span class="w">        </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;======================================&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">fail_count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">pending_count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Private helpers</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Internal — drain both queues in order and compare</span>
+<span class="w">    </span><span class="k">local</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">_try_compare</span><span class="p">();</span>
+<span class="w">        </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="n">expected_q</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">actual_q</span><span class="p">.</span><span class="n">size</span><span class="p">()</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">T</span><span class="w"> </span><span class="n">exp_txn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">expected_q</span><span class="p">.</span><span class="n">pop_front</span><span class="p">();</span>
+<span class="w">            </span><span class="n">T</span><span class="w"> </span><span class="n">act_txn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">actual_q</span><span class="p">.</span><span class="n">pop_front</span><span class="p">();</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">exp_txn</span><span class="p">.</span><span class="n">compare</span><span class="p">(</span><span class="n">act_txn</span><span class="p">))</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                </span><span class="n">pass_count</span><span class="o">++</span><span class="p">;</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<span class="w">                    </span><span class="p">$</span><span class="n">display</span><span class="p">(</span><span class="s">&quot;[%0t] %s PASS txn_id=%0d&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">$</span><span class="kt">time</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">exp_txn</span><span class="p">.</span><span class="n">txn_id</span><span class="p">);</span>
+<span class="w">            </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                </span><span class="n">fail_count</span><span class="o">++</span><span class="p">;</span>
+<span class="w">                </span><span class="p">$</span><span class="n">error</span><span class="p">(</span><span class="s">&quot;[%0t] %s FAIL</span><span class="se">\n</span><span class="s">  EXP: %s</span><span class="se">\n</span><span class="s">  ACT: %s&quot;</span><span class="p">,</span>
+<span class="w">                       </span><span class="p">$</span><span class="kt">time</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">exp_txn</span><span class="p">.</span><span class="n">to_string</span><span class="p">(),</span><span class="w"> </span><span class="n">act_txn</span><span class="p">.</span><span class="n">to_string</span><span class="p">());</span>
+<span class="w">            </span><span class="k">end</span>
+<span class="w">        </span><span class="k">end</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="kd">endclass</span>
+</pre></div>
+</pre>
+    </details>
+</section>
+
+
+        </article>
+        <footer class="content-footer">
+            Generated by VeriScribe 0.1.0 on 2026-03-25 04:56:51
+        </footer>
+    </main>
+    <script src="static/js/nav.js"></script>
+    <script src="static/js/theme-toggle.js"></script>
+    <script src="static/js/search.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    
+    
+</body>
+</html>

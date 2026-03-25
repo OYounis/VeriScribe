@@ -1,0 +1,123 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ entity.name }}{% endblock %}
+{% block content %}
+<h1 class="entity-name">
+    <span class="kind-badge class">class</span> {{ entity.name }}
+    {% if entity.is_virtual %}<span class="badge virtual">&lt;&lt;virtual&gt;&gt;</span>{% endif %}
+    {% if entity.is_abstract %}<span class="badge abstract">&lt;&lt;abstract&gt;&gt;</span>{% endif %}
+</h1>
+
+{% if entity.base_class %}
+<p class="inheritance-chain">
+    Extends: <a href="class_{{ entity.base_class }}.html">{{ entity.base_class }}</a>
+</p>
+{% endif %}
+
+{% if entity.brief %}
+<p class="brief">{{ entity.brief | markdown | safe }}</p>
+{% endif %}
+
+{% if entity.deprecated %}
+<div class="deprecated-warning">Deprecated: {{ entity.deprecated_message }}</div>
+{% endif %}
+
+{% if entity.uml_svg %}
+<section class="uml-section">
+    <h2>Class Diagram</h2>
+    <div class="uml-diagram">{{ entity.uml_svg | safe }}</div>
+</section>
+{% endif %}
+
+{% if entity.description %}
+<section class="description">{{ entity.description | markdown | safe }}</section>
+{% endif %}
+
+{% if entity.type_params %}
+<section>
+    <h2>Type Parameters</h2>
+    {% with params=entity.type_params %}
+    {% include "partials/param_table.html.j2" %}
+    {% endwith %}
+</section>
+{% endif %}
+
+{% if entity.properties %}
+<section>
+    <h2>Properties</h2>
+    <div class="table-responsive">
+    <table class="properties-table">
+        <thead>
+            <tr><th>Visibility</th><th>Type</th><th>Name</th><th>Rand</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+        {% for prop in entity.properties %}
+        <tr>
+            <td><span class="visibility-badge {{ prop.visibility.value }}">{{ prop.visibility.value }}</span></td>
+            <td><code>{{ prop.type_str }}</code></td>
+            <td><code>{{ prop.name }}</code></td>
+            <td>{% if prop.is_rand %}rand{% elif prop.is_randc %}randc{% endif %}</td>
+            <td>{{ prop.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+</section>
+{% endif %}
+
+{% if entity.methods %}
+<section>
+    <h2>Methods</h2>
+    {% for method in entity.methods %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.constraints %}
+<section>
+    <h2>Constraints</h2>
+    <ul class="constraint-list">
+    {% for con in entity.constraints %}
+        <li>
+            <code>{{ con.name }}</code>
+            {% if con.brief %} &mdash; {{ con.brief }}{% endif %}
+        </li>
+    {% endfor %}
+    </ul>
+</section>
+{% endif %}
+
+{% if entity.covergroups %}
+<section>
+    <h2>Covergroups</h2>
+    {% for cg in entity.covergroups %}
+    <div class="covergroup-detail">
+        <h3>{{ cg.name }}</h3>
+        {% if cg.brief %}<p>{{ cg.brief }}</p>{% endif %}
+    </div>
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.derived_classes %}
+<section>
+    <h2>Derived Classes</h2>
+    <ul>
+    {% for dc in entity.derived_classes %}
+        <li><a href="class_{{ dc.name }}.html">{{ dc.name }}</a></li>
+    {% endfor %}
+    </ul>
+</section>
+{% endif %}
+
+{% if config.html.show_source_links and entity.source_text %}
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code">{{ entity.source_text | highlight_sv | safe }}</pre>
+    </details>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,61 @@
+# veriscribe.yml — VeriScribe documentation configuration for the UART Controller example
+# Run `veriscribe build` from this directory to generate documentation.
+
+project:
+  name: "UART Controller"
+  version: "1.0.0"
+  description: >
+    A fully-documented UART controller example demonstrating VeriScribe's
+    ability to extract Doxygen comments, render WaveDrom waveforms,
+    Mermaid diagrams, and OOP class hierarchies from SystemVerilog source.
+  author: "VeriScribe Example"
+
+input:
+  sources:
+    - "rtl/**/*.sv"
+    - "classes/**/*.sv"
+  exclude: []
+  include_paths:
+    - "rtl"
+    - "classes"
+  defines:
+    SIMULATION: 1
+  top_modules:
+    - uart_ctrl
+
+output:
+  directory: "./docs"
+  formats:
+    - html
+    - markdown
+  clean_before_build: true
+
+diagrams:
+  pinout:
+    enabled: true
+    top_modules:
+      - uart_ctrl
+  uml:
+    enabled: true
+    include_packages: true
+  wavedrom:
+    enabled: true
+    # Requires: npm install -g wavedrom-cli
+    # Falls back to client-side JS rendering in HTML if not installed.
+    cli_path: "wavedrom-cli"
+  mermaid:
+    enabled: true
+    # Requires: npm install -g @mermaid-js/mermaid-cli
+    # Falls back to client-side JS rendering in HTML if not installed.
+    cli_path: "mmdc"
+    theme: "default"
+
+html:
+  theme: "default"
+  search: true
+  syntax_highlight: true
+  include_source: true
+
+logging:
+  level: "debug"
+  file: veriscribe.log

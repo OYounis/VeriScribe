@@ -1,0 +1,22 @@
+<div class="table-responsive">
+<table class="param-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for param in params %}
+    <tr>
+        <td><code>{{ param.name }}</code></td>
+        <td><code>{{ param.type_str }}</code></td>
+        <td>{% if param.default_value %}<code>{{ param.default_value }}</code>{% endif %}</td>
+        <td>{{ param.brief }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>

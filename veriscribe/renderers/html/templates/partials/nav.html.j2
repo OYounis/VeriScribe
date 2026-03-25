@@ -1,0 +1,24 @@
+{% for group in nav_tree %}
+<div class="nav-group">
+    <h3 class="nav-group-title">{{ group.title }}</h3>
+    <ul class="nav-list">
+    {% for item in group.entries %}
+        <li class="nav-item{% if item.is_deprecated %} deprecated{% endif %}">
+            <a href="{{ item.url }}" class="nav-link{% if item.children %} has-children{% endif %}">
+                <span class="kind-badge {{ item.kind }}">{{ item.kind[0] | upper }}</span>
+                {{ item.name }}
+            </a>
+            {% if item.children %}
+            <ul class="nav-children">
+                {% for child in item.children %}
+                <li class="nav-item">
+                    <a href="{{ child.url }}" class="nav-link">{{ child.name }}</a>
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </li>
+    {% endfor %}
+    </ul>
+</div>
+{% endfor %}

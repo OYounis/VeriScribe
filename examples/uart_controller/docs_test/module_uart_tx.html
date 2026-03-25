@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>uart_tx — UART Controller</title>
+    
+    <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="static/css/syntax.css">
+    
+    
+</head>
+<body>
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">&#9776;</button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            
+            <h1 class="project-name">UART Controller</h1>
+            <span class="project-version">1.0.0</span>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <nav class="sidebar-nav" id="nav">
+            
+<div class="nav-group">
+    <h3 class="nav-group-title">Packages</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="package_uart_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_scoreboard_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_scoreboard_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_transaction_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_transaction_pkg
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Modules</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="module_uart_ctrl.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_ctrl
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_rx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_rx
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_tx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_tx
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Classes</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Functions</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+        </nav>
+    </aside>
+    <main class="content">
+        <header class="content-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="index.html">Home</a></li>
+        
+        
+        <li><a href="hierarchy.html">Modules</a></li>
+        
+        <li>uart_tx</li>
+        
+        
+    </ol>
+</nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+        </header>
+        <article class="page-content">
+            
+<h1 class="entity-name">
+    <span class="kind-badge module">module</span> uart_tx
+</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code"><div class="highlight"><pre><span></span><span class="c1">/// @file uart_tx.sv</span>
+<span class="c1">/// @brief UART transmitter with FIFO and 16× oversampling clock</span>
+<span class="c1">/// @author VeriScribe Example</span>
+<span class="c1">/// @version 1.0.0</span>
+<span class="c1">/// @since 1.0.0</span>
+<span class="c1">/// @brief UART transmitter — serialises bytes from an internal FIFO</span>
+<span class="c1">///</span>
+<span class="c1">/// The transmitter accepts bytes via a simple push interface.  Internally it</span>
+<span class="c1">/// buffers up to `FIFO_DEPTH` bytes (see `uart_pkg`), generates a 16×</span>
+<span class="c1">/// oversampling clock tick from `baud_div`, and serialises each frame as:</span>
+<span class="c1">///   START | D0..D7 | [PARITY] | STOP(×1 or ×2)</span>
+<span class="c1">///</span>
+<span class="c1">/// @param DATA_W   Width of the data bus (default 8 — do not change for UART)</span>
+<span class="c1">///</span>
+<span class="c1">/// @wavedrom</span>
+<span class="c1">/// {</span>
+<span class="c1">///   &quot;signal&quot;: [</span>
+<span class="c1">///     {&quot;name&quot;: &quot;clk&quot;,      &quot;wave&quot;: &quot;p............&quot;},</span>
+<span class="c1">///     {&quot;name&quot;: &quot;tx_push&quot;,  &quot;wave&quot;: &quot;010..........&quot;},</span>
+<span class="c1">///     {&quot;name&quot;: &quot;tx_data&quot;,  &quot;wave&quot;: &quot;x=x..........&quot;, &quot;data&quot;: [&quot;0x41&quot;]},</span>
+<span class="c1">///     {&quot;name&quot;: &quot;tx_full&quot;,  &quot;wave&quot;: &quot;0............&quot;},</span>
+<span class="c1">///     {},</span>
+<span class="c1">///     {&quot;name&quot;: &quot;txd&quot;,      &quot;wave&quot;: &quot;1.0.=.=.=.=.1&quot;, &quot;data&quot;: [&quot;0&quot;,&quot;1&quot;,&quot;0&quot;,&quot;0&quot;]},</span>
+<span class="c1">///     {&quot;name&quot;: &quot;tx_busy&quot;,  &quot;wave&quot;: &quot;0.1.........0&quot;}</span>
+<span class="c1">///   ],</span>
+<span class="c1">///   &quot;head&quot;: {&quot;text&quot;: &quot;UART TX: transmit byte 0x41 (&#39;A&#39;)&quot;}</span>
+<span class="c1">/// }</span>
+<span class="k">module</span><span class="w"> </span><span class="n">uart_tx</span>
+<span class="w">    </span><span class="k">import</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::*</span><span class="p">;</span>
+<span class="p">#(</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">DATA_W</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">8</span>
+<span class="p">)(</span>
+<span class="w">    </span><span class="c1">/// @port clk    System clock</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">clk</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port rst_n  Active-low synchronous reset</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">rst_n</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port cfg    UART configuration (baud_div, parity, stop_bits, tx_en)</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="n">uart_cfg_t</span><span class="w">            </span><span class="n">cfg</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port tx_push   Strobe: push one byte into the TX FIFO</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">tx_push</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port tx_data   Byte to transmit</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">    </span><span class="n">tx_data</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port tx_full   TX FIFO is full — do not push when asserted</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">tx_full</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port tx_empty  TX FIFO is empty</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">tx_empty</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port txd       Serial output line (idle-high)</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">txd</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port tx_busy   Asserted while a frame is being serialised</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">tx_busy</span>
+<span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Local types</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Transmitter FSM states</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">TX_IDLE</span><span class="p">,</span><span class="w">   </span><span class="c1">//!&lt; Waiting for data</span>
+<span class="w">        </span><span class="n">TX_START</span><span class="p">,</span><span class="w">  </span><span class="c1">//!&lt; Sending start bit</span>
+<span class="w">        </span><span class="n">TX_DATA</span><span class="p">,</span><span class="w">   </span><span class="c1">//!&lt; Shifting data bits</span>
+<span class="w">        </span><span class="n">TX_PARITY</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; Sending parity bit (when enabled)</span>
+<span class="w">        </span><span class="n">TX_STOP</span><span class="w">    </span><span class="c1">//!&lt; Sending stop bit(s)</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">tx_state_e</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Internal signals</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Current FSM state</span>
+<span class="w">    </span><span class="n">tx_state_e</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="n">next_state</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief 16× oversampling baud tick</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">baud_tick</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Baud-rate prescaler counter</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">BAUD_DIV_WIDTH</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">baud_cnt</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Oversample counter (0-15)</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">3</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">os_cnt</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Shift register holding the current frame</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">shift_reg</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Bit index within the frame</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">3</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">bit_cnt</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Stop-bit counter</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">stop_cnt</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Parity accumulator</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">parity_bit</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Simple synchronous FIFO (power-of-2 depth via pointer wrap)</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief FIFO storage array</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">fifo_mem</span><span class="w"> </span><span class="p">[</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">];</span>
+<span class="w">    </span><span class="c1">/// @brief FIFO write pointer</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">wr_ptr</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief FIFO read pointer</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">rd_ptr</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Number of entries currently in the FIFO</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">fifo_count</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">fifo_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">wr_ptr</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">rd_ptr</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">tx_full</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">fifo_count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">);</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">tx_empty</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">fifo_count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">wr_ptr</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">tx_push</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">tx_full</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">cfg</span><span class="p">.</span><span class="n">tx_en</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">fifo_mem</span><span class="p">[</span><span class="n">wr_ptr</span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">tx_data</span><span class="p">;</span>
+<span class="w">            </span><span class="n">wr_ptr</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">wr_ptr</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Baud-rate generator (16× oversampling)</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">baud_cnt</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">cfg</span><span class="p">.</span><span class="n">baud_div</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">baud_cnt</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">baud_cnt</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">baud_cnt</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">            </span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Oversample counter and bit-centre detection</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span>
+<span class="w">            </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="p">)</span>
+<span class="w">            </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="m">&#39;0</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// TX FSM</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">tx_busy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">);</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span>
+<span class="w">            </span><span class="n">state</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">;</span>
+<span class="w">        </span><span class="k">else</span>
+<span class="w">            </span><span class="n">state</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">next_state</span><span class="p">;</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="k">always_comb</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">state</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="w">            </span><span class="nl">TX_IDLE:</span><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">tx_empty</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">cfg</span><span class="p">.</span><span class="n">tx_en</span><span class="p">)</span><span class="w">  </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TX_START</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">TX_START:</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="p">)</span><span class="w"> </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TX_DATA</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">TX_DATA:</span><span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">bit_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DATA_W</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+<span class="w">                          </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">cfg</span><span class="p">.</span><span class="n">parity</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">PARITY_NONE</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">TX_PARITY</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">TX_STOP</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">TX_PARITY:</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="p">)</span><span class="w"> </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TX_STOP</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">TX_STOP:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                </span><span class="kt">logic</span><span class="w"> </span><span class="n">stop_done</span><span class="p">;</span>
+<span class="w">                </span><span class="n">stop_done</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">cfg</span><span class="p">.</span><span class="n">stop_bits</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">STOP_2</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">stop_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">stop_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">stop_done</span><span class="p">)</span>
+<span class="w">                    </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">;</span>
+<span class="w">            </span><span class="k">end</span>
+<span class="w">            </span><span class="k">default</span><span class="o">:</span><span class="w">  </span><span class="n">next_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">;</span>
+<span class="w">        </span><span class="k">endcase</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Serial output and shift register</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">txd</span><span class="w">        </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">            </span><span class="n">shift_reg</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">bit_cnt</span><span class="w">    </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">stop_cnt</span><span class="w">   </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">rd_ptr</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="k">case</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="p">)</span>
+<span class="w">                </span><span class="nl">TX_IDLE:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                    </span><span class="n">txd</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">tx_empty</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">cfg</span><span class="p">.</span><span class="n">tx_en</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                        </span><span class="n">shift_reg</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">fifo_mem</span><span class="p">[</span><span class="n">rd_ptr</span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]];</span>
+<span class="w">                        </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">&lt;=</span>
+<span class="w">                            </span><span class="p">(</span><span class="n">cfg</span><span class="p">.</span><span class="n">parity</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">PARITY_ODD</span><span class="p">)</span>
+<span class="w">                            </span><span class="o">?</span><span class="w"> </span><span class="n">odd_parity8</span><span class="p">(</span><span class="n">fifo_mem</span><span class="p">[</span><span class="n">rd_ptr</span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]])</span>
+<span class="w">                            </span><span class="o">:</span><span class="w"> </span><span class="o">^</span><span class="n">fifo_mem</span><span class="p">[</span><span class="n">rd_ptr</span><span class="p">[$</span><span class="n">clog2</span><span class="p">(</span><span class="n">uart_pkg</span><span class="o">::</span><span class="n">FIFO_DEPTH</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]];</span>
+<span class="w">                        </span><span class="n">rd_ptr</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">rd_ptr</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                    </span><span class="k">end</span>
+<span class="w">                </span><span class="k">end</span>
+<span class="w">                </span><span class="nl">TX_START:</span><span class="w"> </span><span class="n">txd</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">                </span><span class="nl">TX_DATA:</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                    </span><span class="n">txd</span><span class="w">       </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">shift_reg</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span>
+<span class="w">                    </span><span class="n">shift_reg</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="p">{</span><span class="mb">1&#39;b0</span><span class="p">,</span><span class="w"> </span><span class="n">shift_reg</span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">1</span><span class="p">]};</span>
+<span class="w">                    </span><span class="n">bit_cnt</span><span class="w">   </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">bit_cnt</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                </span><span class="k">end</span>
+<span class="w">                </span><span class="nl">TX_PARITY:</span><span class="w"> </span><span class="n">txd</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">parity_bit</span><span class="p">;</span>
+<span class="w">                </span><span class="nl">TX_STOP:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                    </span><span class="n">txd</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">baud_tick</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">os_cnt</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">15</span><span class="p">)</span>
+<span class="w">                        </span><span class="n">stop_cnt</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">stop_cnt</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">next_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TX_IDLE</span><span class="p">)</span>
+<span class="w">                        </span><span class="n">stop_cnt</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">                </span><span class="k">end</span>
+<span class="w">                </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="n">txd</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">            </span><span class="k">endcase</span>
+<span class="w">        </span><span class="k">end</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="k">endmodule</span>
+</pre></div>
+</pre>
+    </details>
+    
+</section>
+
+
+        </article>
+        <footer class="content-footer">
+            Generated by VeriScribe 0.1.0 on 2026-03-25 04:56:51
+        </footer>
+    </main>
+    <script src="static/js/nav.js"></script>
+    <script src="static/js/theme-toggle.js"></script>
+    <script src="static/js/search.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    
+    
+</body>
+</html>

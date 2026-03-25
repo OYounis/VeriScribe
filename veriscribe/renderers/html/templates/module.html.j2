@@ -1,0 +1,113 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ entity.name }}{% endblock %}
+{% block content %}
+<h1 class="entity-name">
+    <span class="kind-badge module">module</span> {{ entity.name }}
+</h1>
+
+{% if entity.brief %}
+<p class="brief">{{ entity.brief | markdown | safe }}</p>
+{% endif %}
+
+{% if entity.deprecated %}
+<div class="deprecated-warning">Deprecated: {{ entity.deprecated_message }}</div>
+{% endif %}
+
+{% if entity.pinout_svg %}
+<section class="pinout-section">
+    <h2>Pin Diagram</h2>
+    <div class="pinout-diagram">{{ entity.pinout_svg | safe }}</div>
+</section>
+{% endif %}
+
+{% if entity.description %}
+<section class="description">{{ entity.description | markdown | safe }}</section>
+{% endif %}
+
+{% if entity.parameters %}
+<section>
+    <h2>Parameters</h2>
+    {% with params=entity.parameters %}
+    {% include "partials/param_table.html.j2" %}
+    {% endwith %}
+</section>
+{% endif %}
+
+{% if entity.ports %}
+<section>
+    <h2>Ports</h2>
+    {% with ports=entity.ports %}
+    {% include "partials/port_table.html.j2" %}
+    {% endwith %}
+</section>
+{% endif %}
+
+{% if entity.instances %}
+<section>
+    <h2>Instances</h2>
+    <table class="instances-table">
+        <thead><tr><th>Instance</th><th>Module</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for inst in entity.instances %}
+        <tr>
+            <td>{{ inst.name }}</td>
+            <td><a href="module_{{ inst.module_name }}.html">{{ inst.module_name }}</a></td>
+            <td>{{ inst.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if entity.functions %}
+<section>
+    <h2>Functions</h2>
+    {% for func in entity.functions %}
+    {% with method=func %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endwith %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.tasks %}
+<section>
+    <h2>Tasks</h2>
+    {% for task in entity.tasks %}
+    {% with method=task %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endwith %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% for wd in entity.wavedrom_blocks %}
+<section class="wavedrom-section">
+    <h2>Waveform</h2>
+    <div class="wavedrom-diagram">
+        <script type="WaveDrom">{{ wd | tojson }}</script>
+    </div>
+</section>
+{% endfor %}
+
+{% for mm in entity.mermaid_blocks %}
+<section class="mermaid-section">
+    <h2>Diagram</h2>
+    <div class="mermaid">{{ mm }}</div>
+</section>
+{% endfor %}
+
+{% if config.html.show_source_links and entity.source_text %}
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code">{{ entity.source_text | highlight_sv | safe }}</pre>
+    </details>
+    {% if config.html.source_base_url %}
+    <a href="{{ config.html.source_base_url }}/{{ entity.file_path }}" class="source-link" target="_blank">View on repository</a>
+    {% endif %}
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,24 @@
+<div class="table-responsive">
+<table class="port-table">
+    <thead>
+        <tr>
+            <th>Direction</th>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Width</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for port in ports %}
+    <tr>
+        <td><span class="port-dir dir-{{ port.direction }}">{{ port.direction }}</span></td>
+        <td><code>{{ port.name }}</code>{% if port.is_clock %} <span class="signal-badge clock">CLK</span>{% endif %}{% if port.is_reset %} <span class="signal-badge reset">RST</span>{% endif %}</td>
+        <td><code>{{ port.type_str }}</code></td>
+        <td>{% if port.width %}{{ port.width }}{% endif %}</td>
+        <td>{{ port.brief }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>

@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>uart_ctrl — UART Controller</title>
+    
+    <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="static/css/syntax.css">
+    
+    
+</head>
+<body>
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">&#9776;</button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            
+            <h1 class="project-name">UART Controller</h1>
+            <span class="project-version">1.0.0</span>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <nav class="sidebar-nav" id="nav">
+            
+<div class="nav-group">
+    <h3 class="nav-group-title">Packages</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="package_uart_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_scoreboard_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_scoreboard_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_transaction_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_transaction_pkg
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Modules</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="module_uart_ctrl.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_ctrl
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_rx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_rx
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_tx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_tx
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Classes</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Functions</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+        </nav>
+    </aside>
+    <main class="content">
+        <header class="content-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="index.html">Home</a></li>
+        
+        
+        <li><a href="hierarchy.html">Modules</a></li>
+        
+        <li>uart_ctrl</li>
+        
+        
+    </ol>
+</nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+        </header>
+        <article class="page-content">
+            
+<h1 class="entity-name">
+    <span class="kind-badge module">module</span> uart_ctrl
+</h1>
+
+
+
+
+
+
+
+
+
+
+<section>
+    <h2>Parameters</h2>
+    
+    <div class="table-responsive">
+<table class="param-table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+    
+    <tr>
+        <td><code>DATA_W</code></td>
+        <td><code>int</code></td>
+        <td><code>8</code></td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><code>ADDR_W</code></td>
+        <td><code>int</code></td>
+        <td><code>8</code></td>
+        <td></td>
+    </tr>
+    
+    </tbody>
+</table>
+</div>
+    
+</section>
+
+
+
+<section>
+    <h2>Ports</h2>
+    
+    <div class="table-responsive">
+<table class="port-table">
+    <thead>
+        <tr>
+            <th>Direction</th>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Width</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>clk</code> <span class="signal-badge clock">CLK</span></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>rst_n</code> <span class="signal-badge reset">RST</span></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>psel</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>penable</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>pwrite</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>paddr</code></td>
+        <td><code>logic[7:0]</code></td>
+        <td>8</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>pwdata</code></td>
+        <td><code>logic[31:0]</code></td>
+        <td>32</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-output">output</span></td>
+        <td><code>prdata</code></td>
+        <td><code>logic[31:0]</code></td>
+        <td>32</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-output">output</span></td>
+        <td><code>pready</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-output">output</span></td>
+        <td><code>pslverr</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-output">output</span></td>
+        <td><code>txd</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-input">input</span></td>
+        <td><code>rxd</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    <tr>
+        <td><span class="port-dir dir-output">output</span></td>
+        <td><code>irq</code></td>
+        <td><code>logic</code></td>
+        <td>1</td>
+        <td></td>
+    </tr>
+    
+    </tbody>
+</table>
+</div>
+    
+</section>
+
+
+
+<section>
+    <h2>Instances</h2>
+    <table class="instances-table">
+        <thead><tr><th>Instance</th><th>Module</th><th>Description</th></tr></thead>
+        <tbody>
+        
+        <tr>
+            <td>u_tx</td>
+            <td><a href="module_uart_tx.html">uart_tx</a></td>
+            <td></td>
+        </tr>
+        
+        <tr>
+            <td>u_rx</td>
+            <td><a href="module_uart_rx.html">uart_rx</a></td>
+            <td></td>
+        </tr>
+        
+        </tbody>
+    </table>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code"><div class="highlight"><pre><span></span><span class="c1">/// @file uart_ctrl.sv</span>
+<span class="c1">/// @brief Top-level UART controller integrating TX, RX, and APB register interface</span>
+<span class="c1">/// @author VeriScribe Example</span>
+<span class="c1">/// @version 1.0.0</span>
+<span class="c1">/// @since 1.0.0</span>
+<span class="c1">/// @brief Top-level UART controller with APB slave register interface</span>
+<span class="c1">///</span>
+<span class="c1">/// Integrates the UART transmitter (`uart_tx`), receiver (`uart_rx`), and a</span>
+<span class="c1">/// minimal APB3 register file.  Software configures the UART by writing the</span>
+<span class="c1">/// configuration and baud-divisor registers, then reads status and received</span>
+<span class="c1">/// data through the same APB interface.</span>
+<span class="c1">///</span>
+<span class="c1">/// ## Register Map</span>
+<span class="c1">///</span>
+<span class="c1">/// | Offset | Name      | Access | Description                        |</span>
+<span class="c1">/// |--------|-----------|--------|------------------------------------|</span>
+<span class="c1">/// | 0x00   | CFG       | R/W    | UART configuration register        |</span>
+<span class="c1">/// | 0x04   | STATUS    | RO     | TX/RX status flags                 |</span>
+<span class="c1">/// | 0x08   | TX_DATA   | WO     | Write a byte to the TX FIFO        |</span>
+<span class="c1">/// | 0x0C   | RX_DATA   | RO     | Read a byte from the RX FIFO       |</span>
+<span class="c1">/// | 0x10   | IRQ_EN    | R/W    | Interrupt enable mask              |</span>
+<span class="c1">/// | 0x14   | IRQ_STAT  | R/W1C  | Interrupt status (write-1-to-clear)|</span>
+<span class="c1">///</span>
+<span class="c1">/// @param DATA_W   UART data width (default 8, do not change)</span>
+<span class="c1">/// @param ADDR_W   APB address bus width (default 8)</span>
+<span class="c1">///</span>
+<span class="c1">/// @mermaid</span>
+<span class="c1">/// graph LR</span>
+<span class="c1">///     APB[APB Master] --&gt;|write CFG| REG[Register File]</span>
+<span class="c1">///     APB --&gt;|write TX_DATA| TX[uart_tx]</span>
+<span class="c1">///     APB --&gt;|read RX_DATA| RX[uart_rx]</span>
+<span class="c1">///     REG --&gt;|uart_cfg_t| TX</span>
+<span class="c1">///     REG --&gt;|uart_cfg_t| RX</span>
+<span class="c1">///     TX --&gt;|txd| PAD[IO Pads]</span>
+<span class="c1">///     PAD --&gt;|rxd| RX</span>
+<span class="c1">///     TX --&gt;|tx_full/empty| REG</span>
+<span class="c1">///     RX --&gt;|rx_valid/full/error| REG</span>
+<span class="c1">///     REG --&gt;|irq| CPU[CPU]</span>
+<span class="c1">/// @endmermaid</span>
+<span class="k">module</span><span class="w"> </span><span class="n">uart_ctrl</span>
+<span class="w">    </span><span class="k">import</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::*</span><span class="p">;</span>
+<span class="p">#(</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">DATA_W</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">8</span><span class="p">,</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">ADDR_W</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">8</span>
+<span class="p">)(</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Clock and reset</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @port clk    System clock</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">clk</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port rst_n  Active-low synchronous reset</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">rst_n</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// APB slave interface</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @port psel    APB peripheral select</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">psel</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port penable APB enable phase</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">penable</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port pwrite  APB transfer direction (1 = write)</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">pwrite</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port paddr   APB address</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">    </span><span class="n">paddr</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port pwdata  APB write data</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">31</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">          </span><span class="n">pwdata</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port prdata  APB read data</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">31</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">          </span><span class="n">prdata</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port pready  APB ready (tie to 1 for zero-wait-state)</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">pready</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port pslverr APB slave error</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">pslverr</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// UART serial lines</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @port txd  UART transmit line</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">txd</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">/// @port rxd  UART receive line</span>
+<span class="w">    </span><span class="k">input</span><span class="w">  </span><span class="kt">logic</span><span class="w">                 </span><span class="n">rxd</span><span class="p">,</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Interrupt</span>
+<span class="w">    </span><span class="c1">// ------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @port irq  Level-high interrupt request to the CPU</span>
+<span class="w">    </span><span class="k">output</span><span class="w"> </span><span class="kt">logic</span><span class="w">                 </span><span class="n">irq</span>
+<span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Register addresses</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the CFG register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegCfg</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h00</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the STATUS register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegStatus</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h04</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the TX_DATA register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegTxData</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h08</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the RX_DATA register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegRxData</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h0C</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the IRQ_EN register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegIrqEn</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h10</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Offset of the IRQ_STAT register</span>
+<span class="w">    </span><span class="k">localparam</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">ADDR_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">RegIrqStat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h14</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Internal registers and wires</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Stored UART configuration</span>
+<span class="w">    </span><span class="n">uart_cfg_t</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Interrupt enable bits [tx_empty, rx_valid, rx_error]</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">irq_en</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Interrupt status bits (sticky, W1C)</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">irq_stat</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief APB access decoded as a write in the enable phase</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">apb_write</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief APB access decoded as a read in the enable phase</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">apb_read</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">apb_write</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">psel</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">penable</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w">  </span><span class="n">pwrite</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">apb_read</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">psel</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">penable</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">pwrite</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">pready</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">pslverr</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// TX and RX sub-module signals</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w">                 </span><span class="n">tx_push</span><span class="p">,</span><span class="w"> </span><span class="n">tx_full</span><span class="p">,</span><span class="w"> </span><span class="n">tx_empty</span><span class="p">,</span><span class="w"> </span><span class="n">tx_busy</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">    </span><span class="n">tx_wdata</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w">                 </span><span class="n">rx_pop</span><span class="p">,</span><span class="w">  </span><span class="n">rx_valid</span><span class="p">,</span><span class="w"> </span><span class="n">rx_full</span><span class="p">,</span><span class="w">  </span><span class="n">rx_busy</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">    </span><span class="n">rx_rdata</span><span class="p">;</span>
+<span class="w">    </span><span class="n">uart_error_e</span><span class="w">          </span><span class="n">rx_error</span><span class="p">;</span>
+<span class="w">    </span><span class="n">uart_status_t</span><span class="w">         </span><span class="n">status</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">&#39;{</span>
+<span class="w">        </span><span class="nl">tx_empty:</span><span class="w"> </span><span class="n">tx_empty</span><span class="p">,</span>
+<span class="w">        </span><span class="nl">tx_full:</span><span class="w">  </span><span class="n">tx_full</span><span class="p">,</span>
+<span class="w">        </span><span class="nl">rx_empty:</span><span class="w"> </span><span class="o">!</span><span class="n">rx_valid</span><span class="p">,</span>
+<span class="w">        </span><span class="nl">rx_full:</span><span class="w">  </span><span class="n">rx_full</span><span class="p">,</span>
+<span class="w">        </span><span class="nl">tx_busy:</span><span class="w">  </span><span class="n">tx_busy</span><span class="p">,</span>
+<span class="w">        </span><span class="nl">rx_busy:</span><span class="w">  </span><span class="n">rx_busy</span>
+<span class="w">    </span><span class="p">};</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// TX sub-module</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief UART transmitter instance</span>
+<span class="w">    </span><span class="n">uart_tx</span><span class="w"> </span><span class="p">#(.</span><span class="n">DATA_W</span><span class="p">(</span><span class="n">DATA_W</span><span class="p">))</span><span class="w"> </span><span class="n">u_tx</span><span class="w"> </span><span class="p">(</span>
+<span class="w">        </span><span class="p">.</span><span class="n">clk</span><span class="w">      </span><span class="p">(</span><span class="n">clk</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rst_n</span><span class="w">    </span><span class="p">(</span><span class="n">rst_n</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">cfg</span><span class="w">      </span><span class="p">(</span><span class="n">cfg_reg</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">tx_push</span><span class="w">  </span><span class="p">(</span><span class="n">tx_push</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">tx_data</span><span class="w">  </span><span class="p">(</span><span class="n">tx_wdata</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">tx_full</span><span class="w">  </span><span class="p">(</span><span class="n">tx_full</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">tx_empty</span><span class="w"> </span><span class="p">(</span><span class="n">tx_empty</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">txd</span><span class="w">      </span><span class="p">(</span><span class="n">txd</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">tx_busy</span><span class="w">  </span><span class="p">(</span><span class="n">tx_busy</span><span class="p">)</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// RX sub-module</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief UART receiver instance</span>
+<span class="w">    </span><span class="n">uart_rx</span><span class="w"> </span><span class="p">#(.</span><span class="n">DATA_W</span><span class="p">(</span><span class="n">DATA_W</span><span class="p">))</span><span class="w"> </span><span class="n">u_rx</span><span class="w"> </span><span class="p">(</span>
+<span class="w">        </span><span class="p">.</span><span class="n">clk</span><span class="w">      </span><span class="p">(</span><span class="n">clk</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rst_n</span><span class="w">    </span><span class="p">(</span><span class="n">rst_n</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">cfg</span><span class="w">      </span><span class="p">(</span><span class="n">cfg_reg</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rxd</span><span class="w">      </span><span class="p">(</span><span class="n">rxd</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_pop</span><span class="w">   </span><span class="p">(</span><span class="n">rx_pop</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_data</span><span class="w">  </span><span class="p">(</span><span class="n">rx_rdata</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_valid</span><span class="w"> </span><span class="p">(</span><span class="n">rx_valid</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_full</span><span class="w">  </span><span class="p">(</span><span class="n">rx_full</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_busy</span><span class="w">  </span><span class="p">(</span><span class="n">rx_busy</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_error</span><span class="w"> </span><span class="p">(</span><span class="n">rx_error</span><span class="p">)</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// APB write path — register file</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">always_ff</span><span class="w"> </span><span class="p">@(</span><span class="k">posedge</span><span class="w"> </span><span class="n">clk</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">rst_n</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="n">cfg_reg</span><span class="w">      </span><span class="o">&lt;=</span><span class="w"> </span><span class="p">&#39;{</span><span class="w"> </span><span class="nl">baud_div:</span><span class="w"> </span><span class="n">calc_baud_div</span><span class="p">(</span><span class="n">CLK_FREQ_HZ</span><span class="p">,</span><span class="w"> </span><span class="n">DEFAULT_BAUD</span><span class="p">),</span>
+<span class="w">                                </span><span class="nl">parity:</span><span class="w">   </span><span class="n">PARITY_NONE</span><span class="p">,</span>
+<span class="w">                                </span><span class="nl">stop_bits:</span><span class="w"> </span><span class="n">STOP_1</span><span class="p">,</span>
+<span class="w">                                </span><span class="nl">loopback:</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">,</span>
+<span class="w">                                </span><span class="nl">tx_en:</span><span class="w">    </span><span class="mb">1&#39;b1</span><span class="p">,</span>
+<span class="w">                                </span><span class="nl">rx_en:</span><span class="w">    </span><span class="mb">1&#39;b1</span><span class="w"> </span><span class="p">};</span>
+<span class="w">            </span><span class="n">irq_en</span><span class="w">       </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">irq_stat</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">tx_push</span><span class="w">      </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">tx_wdata</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">rx_pop</span><span class="w">       </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">            </span><span class="c1">// Default strobes</span>
+<span class="w">            </span><span class="n">tx_push</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">rx_pop</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">            </span><span class="c1">// Sticky interrupt capture</span>
+<span class="w">            </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">tx_empty</span><span class="p">;</span>
+<span class="w">            </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">rx_valid</span><span class="p">;</span>
+<span class="w">            </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">irq_stat</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="p">(</span><span class="n">rx_error</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">ERR_NONE</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">apb_write</span><span class="p">)</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                </span><span class="k">case</span><span class="w"> </span><span class="p">(</span><span class="n">paddr</span><span class="p">)</span>
+<span class="w">                    </span><span class="nl">RegCfg:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">baud_div</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="mi">0</span><span class="o">+:</span><span class="n">BAUD_DIV_WIDTH</span><span class="p">];</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">parity</span><span class="w">    </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">parity_mode_e</span><span class="p">&#39;(</span><span class="n">pwdata</span><span class="p">[</span><span class="mi">17</span><span class="o">:</span><span class="mi">16</span><span class="p">]);</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">stop_bits</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">stop_bits_e</span><span class="p">&#39;(</span><span class="n">pwdata</span><span class="p">[</span><span class="mi">18</span><span class="p">]);</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">loopback</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="mi">19</span><span class="p">];</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">tx_en</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="mi">20</span><span class="p">];</span>
+<span class="w">                        </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">rx_en</span><span class="w">     </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="mi">21</span><span class="p">];</span>
+<span class="w">                    </span><span class="k">end</span>
+<span class="w">                    </span><span class="nl">RegTxData:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                        </span><span class="n">tx_wdata</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">];</span>
+<span class="w">                        </span><span class="n">tx_push</span><span class="w">  </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">                    </span><span class="k">end</span>
+<span class="w">                    </span><span class="nl">RegIrqEn:</span><span class="w">   </span><span class="n">irq_en</span><span class="w">   </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">pwdata</span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">];</span>
+<span class="w">                    </span><span class="nl">RegIrqStat:</span><span class="w"> </span><span class="n">irq_stat</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">irq_stat</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="o">~</span><span class="n">pwdata</span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">];</span><span class="w"> </span><span class="c1">// W1C</span>
+<span class="w">                    </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="p">;</span>
+<span class="w">                </span><span class="k">endcase</span>
+<span class="w">            </span><span class="k">end</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">apb_read</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">paddr</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">RegRxData</span><span class="p">)</span>
+<span class="w">                </span><span class="n">rx_pop</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">        </span><span class="k">end</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// APB read path</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">always_comb</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">        </span><span class="n">prdata</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="p">(</span><span class="n">paddr</span><span class="p">)</span>
+<span class="w">            </span><span class="nl">RegCfg:</span><span class="w"> </span><span class="k">begin</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">0</span><span class="o">+:</span><span class="n">BAUD_DIV_WIDTH</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">baud_div</span><span class="p">;</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">17</span><span class="o">:</span><span class="mi">16</span><span class="p">]</span><span class="w">             </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">parity</span><span class="p">;</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">18</span><span class="p">]</span><span class="w">                </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">stop_bits</span><span class="p">;</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">19</span><span class="p">]</span><span class="w">                </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">loopback</span><span class="p">;</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">20</span><span class="p">]</span><span class="w">                </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">tx_en</span><span class="p">;</span>
+<span class="w">                </span><span class="n">prdata</span><span class="p">[</span><span class="mi">21</span><span class="p">]</span><span class="w">                </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">rx_en</span><span class="p">;</span>
+<span class="w">            </span><span class="k">end</span>
+<span class="w">            </span><span class="nl">RegStatus:</span><span class="w">   </span><span class="n">prdata</span><span class="p">[$</span><span class="n">bits</span><span class="p">(</span><span class="n">uart_status_t</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">status</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">RegRxData:</span><span class="w">  </span><span class="n">prdata</span><span class="p">[</span><span class="n">DATA_W</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">               </span><span class="o">=</span><span class="w"> </span><span class="n">rx_rdata</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">RegIrqEn:</span><span class="w">   </span><span class="n">prdata</span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">                      </span><span class="o">=</span><span class="w"> </span><span class="n">irq_en</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">RegIrqStat:</span><span class="w"> </span><span class="n">prdata</span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">                      </span><span class="o">=</span><span class="w"> </span><span class="n">irq_stat</span><span class="p">;</span>
+<span class="w">            </span><span class="k">default</span><span class="o">:</span><span class="w">      </span><span class="n">prdata</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">&#39;0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">endcase</span>
+<span class="w">    </span><span class="k">end</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Interrupt generation</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">irq</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">|</span><span class="p">(</span><span class="n">irq_stat</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">irq_en</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Loopback mux (override rxd with txd when loopback is enabled)</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Effective RX input after loopback mux</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">rxd_effective</span><span class="p">;</span>
+<span class="w">    </span><span class="k">assign</span><span class="w"> </span><span class="n">rxd_effective</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">cfg_reg</span><span class="p">.</span><span class="n">loopback</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">txd</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">rxd</span><span class="p">;</span>
+<span class="k">endmodule</span>
+</pre></div>
+</pre>
+    </details>
+    
+</section>
+
+
+        </article>
+        <footer class="content-footer">
+            Generated by VeriScribe 0.1.0 on 2026-03-25 04:56:51
+        </footer>
+    </main>
+    <script src="static/js/nav.js"></script>
+    <script src="static/js/theme-toggle.js"></script>
+    <script src="static/js/search.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    
+    
+</body>
+</html>

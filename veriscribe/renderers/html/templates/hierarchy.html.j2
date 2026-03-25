@@ -1,0 +1,53 @@
+{% extends "base.html.j2" %}
+{% block title %}Hierarchy{% endblock %}
+{% block content %}
+<h1>Design Hierarchy</h1>
+
+{% if module_hierarchy %}
+<section>
+    <h2>Module Hierarchy</h2>
+    <div class="hierarchy-tree">
+    {% macro render_tree(nodes) %}
+    <ul class="tree-list">
+        {% for node in nodes %}
+        <li>
+            <span class="tree-node">
+                <span class="kind-badge module">M</span>
+                <a href="module_{{ node.entity.name }}.html">{{ node.entity.name }}</a>
+            </span>
+            {% if node.children %}
+            {{ render_tree(node.children) }}
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+    {% endmacro %}
+    {{ render_tree(module_hierarchy.roots) }}
+    </div>
+</section>
+{% endif %}
+
+{% if class_hierarchy %}
+<section>
+    <h2>Class Hierarchy</h2>
+    <div class="hierarchy-tree">
+    {% macro render_class_tree(nodes) %}
+    <ul class="tree-list">
+        {% for node in nodes %}
+        <li>
+            <span class="tree-node">
+                <span class="kind-badge class">C</span>
+                <a href="class_{{ node.entity.name }}.html">{{ node.entity.name }}</a>
+            </span>
+            {% if node.children %}
+            {{ render_class_tree(node.children) }}
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+    {% endmacro %}
+    {{ render_class_tree(class_hierarchy.roots) }}
+    </div>
+</section>
+{% endif %}
+{% endblock %}

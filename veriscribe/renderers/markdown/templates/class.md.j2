@@ -1,0 +1,81 @@
+{% if front_matter %}---
+title: "{{ entity.name }}"
+kind: "class"
+{% if entity.base_class %}base_class: "{{ entity.base_class }}"{% endif %}
+---
+{% endif %}
+# Class: {{ entity.name }}
+
+{% if entity.is_virtual %}*virtual*{% endif %}{% if entity.is_abstract %} *abstract*{% endif %}
+
+{% if entity.base_class %}**Extends:** [{{ entity.base_class }}](class_{{ entity.base_class }}.md){% endif %}
+
+{% if entity.brief %}> {{ entity.brief }}{% endif %}
+
+{% if entity.deprecated %}> **Deprecated:** {{ entity.deprecated_message }}{% endif %}
+
+{% if entity.description %}
+{{ entity.description }}
+{% endif %}
+
+{% if entity.uml_svg and embed_diagrams %}
+<details>
+<summary>Class Diagram</summary>
+
+{{ entity.uml_svg }}
+
+</details>
+{% endif %}
+
+{% if entity.properties %}
+## Properties
+
+| Visibility | Type | Name | Rand | Description |
+|------------|------|------|------|-------------|
+{% for prop in entity.properties %}| {{ prop.visibility.value }} | `{{ prop.type_str }}` | `{{ prop.name }}` | {% if prop.is_rand %}rand{% elif prop.is_randc %}randc{% endif %} | {{ prop.brief }} |
+{% endfor %}
+{% endif %}
+
+{% if entity.methods %}
+## Methods
+
+{% for method in entity.methods %}
+### `{{ method.name }}`
+
+{% if method.is_virtual %}*virtual*{% endif %}{% if method.is_static %} *static*{% endif %}{% if method.is_pure %} *pure*{% endif %}
+
+{% if method.return_type %}**Returns:** `{{ method.return_type }}`{% endif %}
+
+{% if method.brief %}{{ method.brief }}{% endif %}
+
+{% if method.arguments %}
+| Argument | Direction | Type | Description |
+|----------|-----------|------|-------------|
+{% for arg in method.arguments %}| `{{ arg.name }}` | {{ arg.direction }} | `{{ arg.type_str }}` | {{ arg.brief }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}
+{% endif %}
+
+{% if entity.constraints %}
+## Constraints
+
+{% for con in entity.constraints %}- `{{ con.name }}`{% if con.brief %} -- {{ con.brief }}{% endif %}
+{% endfor %}
+{% endif %}
+
+{% if entity.derived_classes %}
+## Derived Classes
+
+{% for dc in entity.derived_classes %}- [{{ dc.name }}](class_{{ dc.name }}.md)
+{% endfor %}
+{% endif %}
+
+{% if entity.source_text %}
+## Source
+
+```systemverilog
+{{ entity.source_text }}
+```
+{% endif %}

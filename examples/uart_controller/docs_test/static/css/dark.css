@@ -1,0 +1,58 @@
+/* ==========================================================================
+   VeriScribe Dark Theme Overrides
+   Applied when data-theme="dark" is set on <html>.
+   Most dark theme styles are handled by CSS custom properties in main.css.
+   This file provides additional dark-mode-only adjustments.
+   ========================================================================== */
+
+[data-theme="dark"] .highlight {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+[data-theme="dark"] .highlight pre {
+    background: #1e293b;
+}
+
+[data-theme="dark"] img {
+    opacity: 0.92;
+}
+
+[data-theme="dark"] .pinout-diagram svg,
+[data-theme="dark"] .uml-diagram svg {
+    filter: brightness(0.92) contrast(1.05);
+}
+
+[data-theme="dark"] .method-detail {
+    background: #1a2332;
+}
+
+[data-theme="dark"] .stat-card {
+    background: #1a2332;
+}
+
+[data-theme="dark"] .nav-card {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .modport-detail {
+    background: #1a2332;
+}
+
+[data-theme="dark"] .enum-detail,
+[data-theme="dark"] .covergroup-detail {
+    background: #1a2332;
+}
+
+[data-theme="dark"] th {
+    background: #1a2332;
+}
+
+[data-theme="dark"] .search-box input {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.12);
+}
+
+[data-theme="dark"] .search-input-large input {
+    background: var(--bg-secondary);
+}

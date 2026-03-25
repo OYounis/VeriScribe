@@ -1,0 +1,128 @@
+{% extends "base.html.j2" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h1>{{ project.name }}</h1>
+{% if project.description %}
+<p class="project-description">{{ project.description }}</p>
+{% endif %}
+<div class="project-meta">
+    {% if project.version %}<span class="meta-item"><strong>Version:</strong> {{ project.version }}</span>{% endif %}
+    {% if project.author %}<span class="meta-item"><strong>Author:</strong> {{ project.author }}</span>{% endif %}
+</div>
+
+<section class="stats-panel">
+    <h2>Documentation Statistics</h2>
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span class="stat-number">{{ stats.total_entities }}</span>
+            <span class="stat-label">Total Entities</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-number">{{ stats.documented_entities }}</span>
+            <span class="stat-label">Documented</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-number">{{ "%.1f" | format(stats.coverage_percent) }}%</span>
+            <span class="stat-label">Coverage</span>
+        </div>
+    </div>
+</section>
+
+<section class="quick-nav">
+    <h2>Quick Navigation</h2>
+    <div class="nav-cards">
+        {% if modules %}
+        <a href="#" class="nav-card" onclick="return false">
+            <span class="nav-card-icon kind-badge module">M</span>
+            <span class="nav-card-title">Modules ({{ modules | length }})</span>
+        </a>
+        {% endif %}
+        {% if interfaces %}
+        <a href="#" class="nav-card" onclick="return false">
+            <span class="nav-card-icon kind-badge interface">I</span>
+            <span class="nav-card-title">Interfaces ({{ interfaces | length }})</span>
+        </a>
+        {% endif %}
+        {% if classes %}
+        <a href="#" class="nav-card" onclick="return false">
+            <span class="nav-card-icon kind-badge class">C</span>
+            <span class="nav-card-title">Classes ({{ classes | length }})</span>
+        </a>
+        {% endif %}
+        {% if packages %}
+        <a href="#" class="nav-card" onclick="return false">
+            <span class="nav-card-icon kind-badge package">P</span>
+            <span class="nav-card-title">Packages ({{ packages | length }})</span>
+        </a>
+        {% endif %}
+    </div>
+</section>
+
+{% if modules %}
+<section>
+    <h2>Modules</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for m in modules %}
+        <tr>
+            <td><a href="module_{{ m.name }}.html">{{ m.name }}</a></td>
+            <td>{{ m.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if classes %}
+<section>
+    <h2>Classes</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for c in classes %}
+        <tr>
+            <td><a href="class_{{ c.name }}.html">{{ c.name }}</a></td>
+            <td>{{ c.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if packages %}
+<section>
+    <h2>Packages</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for p in packages %}
+        <tr>
+            <td><a href="package_{{ p.name }}.html">{{ p.name }}</a></td>
+            <td>{{ p.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if interfaces %}
+<section>
+    <h2>Interfaces</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for i in interfaces %}
+        <tr>
+            <td><a href="interface_{{ i.name }}.html">{{ i.name }}</a></td>
+            <td>{{ i.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+{% endblock %}

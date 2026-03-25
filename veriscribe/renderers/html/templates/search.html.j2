@@ -1,0 +1,25 @@
+{% extends "base.html.j2" %}
+{% block title %}Search{% endblock %}
+{% block content %}
+<h1>Search</h1>
+<div class="search-page">
+    <div class="search-input-large">
+        <input type="text" id="search-page-input" placeholder="Search documentation..." autofocus>
+    </div>
+    <div id="search-results" class="search-results">
+        <p class="search-hint">Type to search across all documented entities.</p>
+    </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var pageInput = document.getElementById("search-page-input");
+    if (pageInput && window.VeriScribeSearch) {
+        pageInput.addEventListener("input", function() {
+            window.VeriScribeSearch.search(this.value);
+        });
+    }
+});
+</script>
+{% endblock %}

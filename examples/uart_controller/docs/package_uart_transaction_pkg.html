@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>uart_transaction_pkg — UART Controller</title>
+    
+    <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="static/css/syntax.css">
+    
+    
+</head>
+<body>
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">&#9776;</button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            
+            <h1 class="project-name">UART Controller</h1>
+            <span class="project-version">1.0.0</span>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <nav class="sidebar-nav" id="nav">
+            
+<div class="nav-group">
+    <h3 class="nav-group-title">Packages</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="package_uart_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_scoreboard_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_scoreboard_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_transaction_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_transaction_pkg
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Modules</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="module_uart_ctrl.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_ctrl
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_rx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_rx
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_tx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_tx
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Classes</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Functions</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+        </nav>
+    </aside>
+    <main class="content">
+        <header class="content-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="index.html">Home</a></li>
+        
+        
+        <li><a href="hierarchy.html">Packages</a></li>
+        
+        <li>uart_transaction_pkg</li>
+        
+        
+    </ol>
+</nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+        </header>
+        <article class="page-content">
+            
+<h1 class="entity-name">
+    <span class="kind-badge package">package</span> uart_transaction_pkg
+</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section>
+    <h2>Classes</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        
+        <tr>
+            <td><a href="class_UartTransactionBase.html">UartTransactionBase</a></td>
+            <td>Abstract base class for all UART sequence items</td>
+        </tr>
+        
+        <tr>
+            <td><a href="class_UartTransaction.html">UartTransaction</a></td>
+            <td>Concrete UART data transaction — one transferred byte</td>
+        </tr>
+        
+        </tbody>
+    </table>
+</section>
+
+
+
+
+
+
+
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code"><div class="highlight"><pre><span></span><span class="c1">/// @file uart_transaction.sv</span>
+<span class="c1">/// @brief UART transaction object and sequence-item base class</span>
+<span class="c1">/// @author VeriScribe Example</span>
+<span class="c1">/// @version 1.0.0</span>
+<span class="c1">/// @since 1.0.0</span>
+<span class="c1">/// @brief Package containing the UART transaction sequence-item classes</span>
+<span class="c1">///</span>
+<span class="c1">/// Import this package in testbenches and scoreboards to access</span>
+<span class="c1">/// ``UartTransactionBase`` and ``UartTransaction``.</span>
+<span class="kn">package</span><span class="w"> </span><span class="n">uart_transaction_pkg</span><span class="p">;</span>
+<span class="w">    </span><span class="k">import</span><span class="w"> </span><span class="n">uart_pkg</span><span class="o">::*</span><span class="p">;</span>
+<span class="c1">/// @brief Abstract base class for all UART sequence items</span>
+<span class="c1">///</span>
+<span class="c1">/// Provides a common interface for serialisation, comparison, and display</span>
+<span class="c1">/// that all concrete transaction types must implement.  Inheriting from this</span>
+<span class="c1">/// virtual class ensures that scoreboards and monitors remain polymorphic.</span>
+<span class="k">virtual</span><span class="w"> </span><span class="kd">class</span><span class="w"> </span><span class="nc">UartTransactionBase</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Unique monotonically-increasing transaction ID</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">txn_id</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Simulation timestamp (ns) when the transaction was created</span>
+<span class="w">    </span><span class="kt">realtime</span><span class="w"> </span><span class="n">created_at</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Protected constructor — only subclasses may instantiate</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="k">new</span><span class="p">();</span>
+<span class="w">        </span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="kt">unsigned</span><span class="w"> </span><span class="n">id_gen</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">txn_id</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="n">id_gen</span><span class="o">++</span><span class="p">;</span>
+<span class="w">        </span><span class="n">created_at</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">$</span><span class="kt">realtime</span><span class="p">;</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Serialise this transaction to a human-readable string</span>
+<span class="w">    </span><span class="c1">/// @return Formatted string representation</span>
+<span class="w">    </span><span class="k">pure</span><span class="w"> </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">to_string</span><span class="p">();</span>
+<span class="w">    </span><span class="c1">/// @brief Deep-compare this transaction with another of the same type</span>
+<span class="w">    </span><span class="c1">/// @param[in] other  Transaction to compare against</span>
+<span class="w">    </span><span class="c1">/// @return 1 if equal, 0 otherwise</span>
+<span class="w">    </span><span class="k">pure</span><span class="w"> </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="kt">bit</span><span class="w"> </span><span class="n">compare</span><span class="p">(</span><span class="n">UartTransactionBase</span><span class="w"> </span><span class="n">other</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">/// @brief Clone this transaction (deep copy)</span>
+<span class="w">    </span><span class="c1">/// @return A new transaction object with identical field values</span>
+<span class="w">    </span><span class="k">pure</span><span class="w"> </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="n">UartTransactionBase</span><span class="w"> </span><span class="n">clone</span><span class="p">();</span>
+<span class="kd">endclass</span>
+<span class="c1">/// @brief Concrete UART data transaction — one transferred byte</span>
+<span class="c1">///</span>
+<span class="c1">/// Captures a single UART byte along with the framing parameters that were</span>
+<span class="c1">/// active when it was sent or received.  Used by both the driver and the</span>
+<span class="c1">/// monitor to exchange data with the scoreboard.</span>
+<span class="c1">///</span>
+<span class="c1">/// Example usage:</span>
+<span class="c1">/// ```systemverilog</span>
+<span class="c1">/// UartTransaction txn = new(.data(8&#39;h41), .parity(uart_pkg::PARITY_ODD));</span>
+<span class="c1">/// $display(&quot;%s&quot;, txn.to_string());</span>
+<span class="c1">/// ```</span>
+<span class="kd">class</span><span class="w"> </span><span class="nc">UartTransaction</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="nc">UartTransactionBase</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Fields</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Data byte being transferred</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">7</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">data</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Parity mode used when this transaction was framed</span>
+<span class="w">    </span><span class="n">parity_mode_e</span><span class="w"> </span><span class="n">parity</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Stop-bit count used when this transaction was framed</span>
+<span class="w">    </span><span class="n">stop_bits_e</span><span class="w"> </span><span class="n">stop_bits</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Computed parity bit (1 = mark, 0 = space)</span>
+<span class="w">    </span><span class="kt">logic</span><span class="w"> </span><span class="n">parity_bit</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Error flags reported by the receiver (ERR_NONE on TX side)</span>
+<span class="w">    </span><span class="n">uart_error_e</span><span class="w"> </span><span class="n">rx_error</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Direction: 1 = TX (outgoing), 0 = RX (incoming)</span>
+<span class="w">    </span><span class="kt">bit</span><span class="w"> </span><span class="n">is_tx</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Constructor</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Create a new UART transaction</span>
+<span class="w">    </span><span class="c1">/// @param[in] data       Data byte (default 0x00)</span>
+<span class="w">    </span><span class="c1">/// @param[in] parity     Parity mode (default PARITY_NONE)</span>
+<span class="w">    </span><span class="c1">/// @param[in] stop_bits  Stop bit count (default STOP_1)</span>
+<span class="w">    </span><span class="c1">/// @param[in] is_tx      Direction flag (default 1 = TX)</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="k">new</span><span class="p">(</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">7</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w">   </span><span class="n">data</span><span class="w">      </span><span class="o">=</span><span class="w"> </span><span class="mh">8&#39;h00</span><span class="p">,</span>
+<span class="w">        </span><span class="n">parity_mode_e</span><span class="w"> </span><span class="n">parity</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="n">PARITY_NONE</span><span class="p">,</span>
+<span class="w">        </span><span class="n">stop_bits_e</span><span class="w">   </span><span class="n">stop_bits</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">STOP_1</span><span class="p">,</span>
+<span class="w">        </span><span class="kt">bit</span><span class="w">           </span><span class="n">is_tx</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">        </span><span class="k">super</span><span class="p">.</span><span class="k">new</span><span class="p">();</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">data</span><span class="w">      </span><span class="o">=</span><span class="w"> </span><span class="n">data</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">parity</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="n">parity</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">stop_bits</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">stop_bits</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">is_tx</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="n">is_tx</span><span class="p">;</span>
+<span class="w">        </span><span class="k">this</span><span class="p">.</span><span class="n">rx_error</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">ERR_NONE</span><span class="p">;</span>
+<span class="w">        </span><span class="n">_compute_parity</span><span class="p">();</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Methods</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Compute and store the parity bit based on data and parity mode</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">_compute_parity</span><span class="p">();</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="p">(</span><span class="n">parity</span><span class="p">)</span>
+<span class="w">            </span><span class="nl">PARITY_ODD:</span><span class="w">  </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">odd_parity8</span><span class="p">(</span><span class="n">data</span><span class="p">);</span>
+<span class="w">            </span><span class="nl">PARITY_EVEN:</span><span class="w"> </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">^</span><span class="n">data</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">PARITY_MARK:</span><span class="w"> </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="p">;</span>
+<span class="w">            </span><span class="k">default</span><span class="o">:</span><span class="w">     </span><span class="n">parity_bit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">endcase</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Return true if the receiver reported any error for this byte</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="kt">bit</span><span class="w"> </span><span class="n">has_error</span><span class="p">();</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">rx_error</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">ERR_NONE</span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Virtual overrides</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Serialise this transaction to a readable string</span>
+<span class="w">    </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">to_string</span><span class="p">();</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="p">$</span><span class="n">sformatf</span><span class="p">(</span>
+<span class="w">            </span><span class="s">&quot;[%0d] %s data=0x%02h parity=%s stop=%s err=%s @%0t&quot;</span><span class="p">,</span>
+<span class="w">            </span><span class="n">txn_id</span><span class="p">,</span>
+<span class="w">            </span><span class="n">is_tx</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="s">&quot;TX&quot;</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="s">&quot;RX&quot;</span><span class="p">,</span>
+<span class="w">            </span><span class="n">data</span><span class="p">,</span>
+<span class="w">            </span><span class="n">parity</span><span class="p">.</span><span class="n">name</span><span class="p">(),</span>
+<span class="w">            </span><span class="n">stop_bits</span><span class="p">.</span><span class="n">name</span><span class="p">(),</span>
+<span class="w">            </span><span class="n">rx_error</span><span class="p">.</span><span class="n">name</span><span class="p">(),</span>
+<span class="w">            </span><span class="n">created_at</span>
+<span class="w">        </span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Deep-compare two UART transactions</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// Only data and framing are compared; direction and timestamps are ignored.</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// @param[in] other  Object to compare against (must be a UartTransaction)</span>
+<span class="w">    </span><span class="c1">/// @return 1 if all payload fields match, 0 otherwise</span>
+<span class="w">    </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="kt">bit</span><span class="w"> </span><span class="n">compare</span><span class="p">(</span><span class="n">UartTransactionBase</span><span class="w"> </span><span class="n">other</span><span class="p">);</span>
+<span class="w">        </span><span class="n">UartTransaction</span><span class="w"> </span><span class="n">o</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="p">$</span><span class="n">cast</span><span class="p">(</span><span class="n">o</span><span class="p">,</span><span class="w"> </span><span class="n">other</span><span class="p">))</span><span class="w"> </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="p">(</span><span class="n">data</span><span class="w">      </span><span class="o">==</span><span class="w"> </span><span class="n">o</span><span class="p">.</span><span class="n">data</span><span class="p">)</span><span class="w">      </span><span class="o">&amp;&amp;</span>
+<span class="w">               </span><span class="p">(</span><span class="n">parity</span><span class="w">    </span><span class="o">==</span><span class="w"> </span><span class="n">o</span><span class="p">.</span><span class="n">parity</span><span class="p">)</span><span class="w">    </span><span class="o">&amp;&amp;</span>
+<span class="w">               </span><span class="p">(</span><span class="n">stop_bits</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">o</span><span class="p">.</span><span class="n">stop_bits</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span>
+<span class="w">               </span><span class="p">(</span><span class="n">rx_error</span><span class="w">  </span><span class="o">==</span><span class="w"> </span><span class="n">o</span><span class="p">.</span><span class="n">rx_error</span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Deep-copy this transaction</span>
+<span class="w">    </span><span class="k">virtual</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="n">UartTransactionBase</span><span class="w"> </span><span class="n">clone</span><span class="p">();</span>
+<span class="w">        </span><span class="n">UartTransaction</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="p">(</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">parity</span><span class="p">,</span><span class="w"> </span><span class="n">stop_bits</span><span class="p">,</span><span class="w"> </span><span class="n">is_tx</span><span class="p">);</span>
+<span class="w">        </span><span class="n">c</span><span class="p">.</span><span class="n">rx_error</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">this</span><span class="p">.</span><span class="n">rx_error</span><span class="p">;</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">c</span><span class="p">;</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="kd">endclass</span>
+<span class="k">endpackage</span>
+</pre></div>
+</pre>
+    </details>
+</section>
+
+
+        </article>
+        <footer class="content-footer">
+            Generated by VeriScribe 0.1.0 on 2026-03-25 05:29:09
+        </footer>
+    </main>
+    <script src="static/js/nav.js"></script>
+    <script src="static/js/theme-toggle.js"></script>
+    <script src="static/js/search.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    
+    
+</body>
+</html>

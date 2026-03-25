@@ -1,0 +1,163 @@
+/* ==========================================================================
+   VeriScribe PDF Print Stylesheet
+   Applied by WeasyPrint during PDF generation.
+   ========================================================================== */
+
+@page {
+    size: A4;
+    margin: 2cm;
+
+    @top-center {
+        content: "Documentation";
+        font-size: 8pt;
+        color: #888;
+    }
+
+    @bottom-center {
+        content: "Page " counter(page) " of " counter(pages);
+        font-size: 8pt;
+        color: #888;
+    }
+
+    @bottom-right {
+        content: "VeriScribe";
+        font-size: 7pt;
+        color: #aaa;
+    }
+}
+
+@page :first {
+    margin-top: 0;
+
+    @top-center {
+        content: none;
+    }
+
+    @bottom-center {
+        content: none;
+    }
+
+    @bottom-right {
+        content: none;
+    }
+}
+
+/* Force page breaks between entities */
+.entity-page {
+    page-break-before: always;
+}
+
+.entity-page:first-of-type {
+    page-break-before: auto;
+}
+
+/* Cover page */
+.cover-page {
+    page-break-after: always;
+}
+
+/* No background colours in print */
+body {
+    background: white !important;
+    color: black !important;
+    font-family: 'Noto Sans', 'DejaVu Sans', sans-serif;
+}
+
+/* Table of contents */
+.toc {
+    page-break-after: always;
+}
+
+.toc ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.toc li {
+    margin: 0.4em 0;
+    font-size: 10pt;
+}
+
+.toc a {
+    color: #000;
+    text-decoration: none;
+}
+
+/* Headings */
+h1, h2, h3 {
+    page-break-after: avoid;
+}
+
+h1 {
+    font-size: 18pt;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 13pt;
+    border-bottom: 0.5pt solid #ccc;
+    padding-bottom: 0.2em;
+}
+
+h3 {
+    font-size: 11pt;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+    page-break-inside: avoid;
+}
+
+th, td {
+    border: 0.5pt solid #999;
+    padding: 0.3em 0.5em;
+}
+
+th {
+    background: #eee !important;
+    font-weight: bold;
+}
+
+/* Code */
+code {
+    font-family: 'Courier New', monospace;
+    font-size: 8.5pt;
+    background: #f5f5f5;
+    padding: 0.1em 0.2em;
+}
+
+pre {
+    background: #f5f5f5;
+    border: 0.5pt solid #ddd;
+    padding: 0.5em;
+    font-size: 7.5pt;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    page-break-inside: avoid;
+}
+
+/* Deprecated warning */
+.deprecated-warning {
+    border: 1pt solid #f59e0b;
+    padding: 0.4em 0.6em;
+    margin: 0.5em 0;
+    font-size: 9pt;
+}
+
+/* Kind label */
+.kind-label {
+    font-weight: bold;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 9pt;
+    margin-right: 0.3em;
+}
+
+/* Links in PDF */
+a {
+    color: #000;
+    text-decoration: none;
+}

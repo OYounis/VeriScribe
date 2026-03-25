@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>uart_pkg — UART Controller</title>
+    
+    <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="static/css/syntax.css">
+    
+    
+</head>
+<body>
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">&#9776;</button>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            
+            <h1 class="project-name">UART Controller</h1>
+            <span class="project-version">1.0.0</span>
+        </div>
+        
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search...">
+        </div>
+        
+        <nav class="sidebar-nav" id="nav">
+            
+<div class="nav-group">
+    <h3 class="nav-group-title">Packages</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="package_uart_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_scoreboard_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_scoreboard_pkg
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="package_uart_transaction_pkg.html" class="nav-link">
+                <span class="kind-badge package">P</span>
+                uart_transaction_pkg
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Modules</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="module_uart_ctrl.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_ctrl
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_rx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_rx
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="module_uart_tx.html" class="nav-link">
+                <span class="kind-badge module">M</span>
+                uart_tx
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Classes</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="class_UartScoreboard.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartScoreboard
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransaction.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransaction
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="class_UartTransactionBase.html" class="nav-link">
+                <span class="kind-badge class">C</span>
+                UartTransactionBase
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+<div class="nav-group">
+    <h3 class="nav-group-title">Functions</h3>
+    <ul class="nav-list">
+    
+        <li class="nav-item">
+            <a href="function__compute_parity.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _compute_parity
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function__try_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                _try_compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_calc_baud_div.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                calc_baud_div
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_clone.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                clone
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_compare.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                compare
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_has_error.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                has_error
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_new.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                new
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_odd_parity8.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                odd_parity8
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_report.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                report
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_to_string.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                to_string
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_actual.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_actual
+            </a>
+            
+        </li>
+    
+        <li class="nav-item">
+            <a href="function_write_expected.html" class="nav-link">
+                <span class="kind-badge function">F</span>
+                write_expected
+            </a>
+            
+        </li>
+    
+    </ul>
+</div>
+
+        </nav>
+    </aside>
+    <main class="content">
+        <header class="content-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+        <li><a href="index.html">Home</a></li>
+        
+        
+        <li><a href="hierarchy.html">Packages</a></li>
+        
+        <li>uart_pkg</li>
+        
+        
+    </ol>
+</nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+        </header>
+        <article class="page-content">
+            
+<h1 class="entity-name">
+    <span class="kind-badge package">package</span> uart_pkg
+</h1>
+
+
+
+
+
+
+
+
+
+
+<section>
+    <h2>Typedefs</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        
+        <tr>
+            <td><code>parity_mode_e</code></td>
+            <td><code>enum{PARITY_NONE=2&#39;d0,PARITY_ODD=2&#39;d1,PARITY_EVEN=2&#39;d2,PARITY_MARK=2&#39;d3}uart_pkg::parity_mode_e</code></td>
+            <td>Parity mode selection</td>
+        </tr>
+        
+        <tr>
+            <td><code>stop_bits_e</code></td>
+            <td><code>enum{STOP_1=1&#39;d0,STOP_2=1&#39;d1}uart_pkg::stop_bits_e</code></td>
+            <td>Number of stop bits</td>
+        </tr>
+        
+        <tr>
+            <td><code>uart_error_e</code></td>
+            <td><code>enum{ERR_NONE=3&#39;d0,ERR_FRAMING=3&#39;d1,ERR_PARITY=3&#39;d2,ERR_OVERRUN=3&#39;d4}uart_pkg::uart_error_e</code></td>
+            <td>UART frame error flags</td>
+        </tr>
+        
+        <tr>
+            <td><code>uart_cfg_t</code></td>
+            <td><code>struct packed{logic[15:0] baud_div;uart_pkg::parity_mode_e parity;uart_pkg::stop_bits_e stop_bits;logic loopback;logic tx_en;logic rx_en;}uart_pkg::s$1</code></td>
+            <td>UART configuration register (packed, register-file friendly)</td>
+        </tr>
+        
+        <tr>
+            <td><code>uart_status_t</code></td>
+            <td><code>struct packed{logic tx_empty;logic tx_full;logic rx_empty;logic rx_full;logic tx_busy;logic rx_busy;}uart_pkg::s$2</code></td>
+            <td>UART status register (read-only from software)</td>
+        </tr>
+        
+        </tbody>
+    </table>
+</section>
+
+
+
+
+
+
+
+<section>
+    <h2>Functions</h2>
+    
+    
+    <div class="method-detail" id="uart_pkg-calc_baud_div">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">logic[15:0]</span>
+        
+        <code>calc_baud_div</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Compute the baud-rate clock divisor</p>
+    
+    
+    <div class="method-description"><p>The 16× oversampling clock tick is derived as:
+divisor = CLK_FREQ_HZ / (baud_rate × 16)</p></div>
+    
+    
+</div>
+    
+    
+    
+    <div class="method-detail" id="uart_pkg-odd_parity8">
+    <h3 class="method-name">
+        
+        
+        
+        
+        
+        <span class="return-type">logic</span>
+        
+        <code>odd_parity8</code>
+        ()
+    </h3>
+    
+    <p class="method-brief">Compute odd parity over 8 data bits</p>
+    
+    
+    
+</div>
+    
+    
+</section>
+
+
+
+
+
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code"><div class="highlight"><pre><span></span><span class="c1">/// @file uart_pkg.sv</span>
+<span class="c1">/// @brief UART controller shared types, parameters, and utilities</span>
+<span class="c1">/// @author VeriScribe Example</span>
+<span class="c1">/// @version 1.0.0</span>
+<span class="c1">/// @since 1.0.0</span>
+<span class="c1">/// @brief Package containing all shared definitions for the UART controller</span>
+<span class="c1">///</span>
+<span class="c1">/// This package centralises baud-rate constants, parity and stop-bit enums,</span>
+<span class="c1">/// packed structs for the TX/RX configuration registers, and helper functions</span>
+<span class="c1">/// used throughout the UART subsystem.</span>
+<span class="kn">package</span><span class="w"> </span><span class="n">uart_pkg</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Parameters</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Default system clock frequency in Hz (50 MHz)</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">CLK_FREQ_HZ</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">50000000</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Default baud rate (115200 baud)</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">DEFAULT_BAUD</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">115200</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief FIFO depth for both TX and RX FIFOs (must be a power of 2)</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">FIFO_DEPTH</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">16</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Width of the baud-rate divisor register</span>
+<span class="w">    </span><span class="k">parameter</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">BAUD_DIV_WIDTH</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">16</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Enumerations</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Parity mode selection</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">PARITY_NONE</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mb">2&#39;b00</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; No parity bit</span>
+<span class="w">        </span><span class="n">PARITY_ODD</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="mb">2&#39;b01</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; Odd parity</span>
+<span class="w">        </span><span class="n">PARITY_EVEN</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mb">2&#39;b10</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; Even parity</span>
+<span class="w">        </span><span class="n">PARITY_MARK</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mb">2&#39;b11</span><span class="w">  </span><span class="c1">//!&lt; Mark parity (parity bit always 1)</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">parity_mode_e</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief Number of stop bits</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">STOP_1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b0</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; 1 stop bit</span>
+<span class="w">        </span><span class="n">STOP_2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mb">1&#39;b1</span><span class="w">  </span><span class="c1">//!&lt; 2 stop bits</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">stop_bits_e</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief UART frame error flags</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">2</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">ERR_NONE</span><span class="w">     </span><span class="o">=</span><span class="w"> </span><span class="mb">3&#39;b000</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; No error</span>
+<span class="w">        </span><span class="n">ERR_FRAMING</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mb">3&#39;b001</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; Stop bit not detected</span>
+<span class="w">        </span><span class="n">ERR_PARITY</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="mb">3&#39;b010</span><span class="p">,</span><span class="w"> </span><span class="c1">//!&lt; Parity mismatch</span>
+<span class="w">        </span><span class="n">ERR_OVERRUN</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mb">3&#39;b100</span><span class="w">  </span><span class="c1">//!&lt; RX FIFO overrun</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">uart_error_e</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Structs</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief UART configuration register (packed, register-file friendly)</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// Written once by software before enabling the UART.  All fields take</span>
+<span class="w">    </span><span class="c1">/// effect on the next transaction after the UART is (re-)enabled.</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="k">packed</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">BAUD_DIV_WIDTH</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">baud_div</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; Clock divisor: CLK_FREQ / (BAUD * 16)</span>
+<span class="w">        </span><span class="n">parity_mode_e</span><span class="w">              </span><span class="n">parity</span><span class="p">;</span><span class="w">      </span><span class="c1">//!&lt; Parity mode</span>
+<span class="w">        </span><span class="n">stop_bits_e</span><span class="w">                </span><span class="n">stop_bits</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; Stop bit count</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w">                      </span><span class="n">loopback</span><span class="p">;</span><span class="w">    </span><span class="c1">//!&lt; Enable internal loopback</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w">                      </span><span class="n">tx_en</span><span class="p">;</span><span class="w">       </span><span class="c1">//!&lt; Enable transmitter</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w">                      </span><span class="n">rx_en</span><span class="p">;</span><span class="w">       </span><span class="c1">//!&lt; Enable receiver</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">uart_cfg_t</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">/// @brief UART status register (read-only from software)</span>
+<span class="w">    </span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="k">packed</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">tx_empty</span><span class="p">;</span><span class="w">  </span><span class="c1">//!&lt; TX FIFO is empty</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">tx_full</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; TX FIFO is full</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">rx_empty</span><span class="p">;</span><span class="w">  </span><span class="c1">//!&lt; RX FIFO is empty</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">rx_full</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; RX FIFO is full</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">tx_busy</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; Transmitter is actively sending</span>
+<span class="w">        </span><span class="kt">logic</span><span class="w"> </span><span class="n">rx_busy</span><span class="p">;</span><span class="w">   </span><span class="c1">//!&lt; Receiver is actively sampling</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="n">uart_status_t</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">// Functions</span>
+<span class="w">    </span><span class="c1">// -----------------------------------------------------------------------</span>
+<span class="w">    </span><span class="c1">/// @brief Compute the baud-rate clock divisor</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// The 16× oversampling clock tick is derived as:</span>
+<span class="w">    </span><span class="c1">///   divisor = CLK_FREQ_HZ / (baud_rate × 16)</span>
+<span class="w">    </span><span class="c1">///</span>
+<span class="w">    </span><span class="c1">/// @param[in] clk_hz   System clock frequency in Hz</span>
+<span class="w">    </span><span class="c1">/// @param[in] baud     Desired baud rate</span>
+<span class="w">    </span><span class="c1">/// @return 16-bit divisor value (saturates at 2^BAUD_DIV_WIDTH - 1)</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="k">automatic</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="n">BAUD_DIV_WIDTH</span><span class="o">-</span><span class="mi">1</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">calc_baud_div</span><span class="p">(</span>
+<span class="w">        </span><span class="k">input</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">clk_hz</span><span class="p">,</span>
+<span class="w">        </span><span class="k">input</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">baud</span>
+<span class="w">    </span><span class="p">);</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">div</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">clk_hz</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="p">(</span><span class="n">baud</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">16</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">div</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="o">**</span><span class="n">BAUD_DIV_WIDTH</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">))</span>
+<span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="m">&#39;1</span><span class="p">;</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="n">BAUD_DIV_WIDTH</span><span class="p">&#39;(</span><span class="n">div</span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="w">    </span><span class="c1">/// @brief Compute odd parity over 8 data bits</span>
+<span class="w">    </span><span class="c1">/// @param[in] data 8-bit data word</span>
+<span class="w">    </span><span class="c1">/// @return 1 if the number of set bits is even (odd-parity complement)</span>
+<span class="w">    </span><span class="k">function</span><span class="w"> </span><span class="k">automatic</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="n">odd_parity8</span><span class="p">(</span><span class="k">input</span><span class="w"> </span><span class="kt">logic</span><span class="w"> </span><span class="p">[</span><span class="mi">7</span><span class="o">:</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="n">data</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="o">~</span><span class="p">(</span><span class="o">^</span><span class="n">data</span><span class="p">);</span>
+<span class="w">    </span><span class="k">endfunction</span>
+<span class="k">endpackage</span>
+</pre></div>
+</pre>
+    </details>
+</section>
+
+
+        </article>
+        <footer class="content-footer">
+            Generated by VeriScribe 0.1.0 on 2026-03-25 05:29:09
+        </footer>
+    </main>
+    <script src="static/js/nav.js"></script>
+    <script src="static/js/theme-toggle.js"></script>
+    <script src="static/js/search.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.0/mermaid.min.js"></script>
+    
+    
+</body>
+</html>

@@ -1,0 +1,109 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ entity.name }}{% endblock %}
+{% block content %}
+<h1 class="entity-name">
+    <span class="kind-badge package">package</span> {{ entity.name }}
+</h1>
+
+{% if entity.brief %}
+<p class="brief">{{ entity.brief | markdown | safe }}</p>
+{% endif %}
+
+{% if entity.deprecated %}
+<div class="deprecated-warning">Deprecated: {{ entity.deprecated_message }}</div>
+{% endif %}
+
+{% if entity.description %}
+<section class="description">{{ entity.description | markdown | safe }}</section>
+{% endif %}
+
+{% if entity.imports %}
+<section>
+    <h2>Imports</h2>
+    <ul class="import-list">
+    {% for imp in entity.imports %}
+        <li><code>{{ imp }}</code></li>
+    {% endfor %}
+    </ul>
+</section>
+{% endif %}
+
+{% if entity.typedefs %}
+<section>
+    <h2>Typedefs</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for td in entity.typedefs %}
+        <tr>
+            <td><code>{{ td.name }}</code></td>
+            <td><code>{{ td.underlying_type }}</code></td>
+            <td>{{ td.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if entity.enums %}
+<section>
+    <h2>Enums</h2>
+    {% for en in entity.enums %}
+    <div class="enum-detail">
+        <h3>{{ en.name }}</h3>
+        {% if en.brief %}<p>{{ en.brief }}</p>{% endif %}
+    </div>
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.classes %}
+<section>
+    <h2>Classes</h2>
+    <table class="entity-list-table">
+        <thead><tr><th>Name</th><th>Description</th></tr></thead>
+        <tbody>
+        {% for cls in entity.classes %}
+        <tr>
+            <td><a href="class_{{ cls.name }}.html">{{ cls.name }}</a></td>
+            <td>{{ cls.brief }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endif %}
+
+{% if entity.functions %}
+<section>
+    <h2>Functions</h2>
+    {% for func in entity.functions %}
+    {% with method=func %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endwith %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if entity.tasks %}
+<section>
+    <h2>Tasks</h2>
+    {% for task in entity.tasks %}
+    {% with method=task %}
+    {% include "partials/method_detail.html.j2" %}
+    {% endwith %}
+    {% endfor %}
+</section>
+{% endif %}
+
+{% if config.html.show_source_links and entity.source_text %}
+<section class="source-section">
+    <h2>Source</h2>
+    <details>
+        <summary>Show source code</summary>
+        <pre class="source-code">{{ entity.source_text | highlight_sv | safe }}</pre>
+    </details>
+</section>
+{% endif %}
+{% endblock %}
